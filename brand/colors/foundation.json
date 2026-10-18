@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "name": "The Kokka Foundation — sub-brand tokens",
+    "version": "1.0.0",
+    "derivedFrom": "./tokens.json",
+    "note": "The Kokka Foundation is a sub-brand of Kokka & Company. It inherits EVERYTHING from tokens.json and print.json — type, scale, spacing, margins, rules, layout, the K — and overrides only what is listed here: the four brand primitives, the logo colourways and wordmark, and the organisation and provenance details. Because the override replaces the primitives themselves, every role pointer in tokens.json and print.json (color.brand.dark, color.brand.mid, ...) resolves to the green ramp with no other change. Hand-edited; scripts/build-foundation.mjs generates everything downstream and scripts/check-foundation.mjs gates it.",
+    "reviewed": "2026-10-17"
+  },
+  "id": "foundation",
+  "color": {
+    "brand": {
+      "note": "The Kokka blue ramp rotated to forest green in OKLCH: each step keeps the blue step's lightness, so every contrast ratio the brand relies on is preserved (within 0.2), and only hue (236° -> ~150°) and chroma change. Chroma is raised ~1.5x because a green at the blue ramp's chroma reads as grey-olive rather than forest.",
+      "darker": {
+        "value": "#1B3320",
+        "rgb": [27, 51, 32],
+        "role": "Evergreen. Dark section grounds, filled table headers, callouts, document titles. The anchor colour of the Foundation. White on it is 13.63."
+      },
+      "dark": {
+        "value": "#2B6035",
+        "rgb": [43, 96, 53],
+        "role": "Forest green — THE Foundation colour. The primary logo colourway on white, and serif headings on a light ground. 7.43 on white."
+      },
+      "mid": {
+        "value": "#439458",
+        "rgb": [67, 148, 88],
+        "role": "Interactive and accent green: links, buttons, focus rings, eyebrow labels, the accent rule under a title. Large text and UI only — 3.74 on white."
+      },
+      "light": {
+        "value": "#86DB9D",
+        "rgb": [134, 219, 157],
+        "role": "Mint. Accent on evergreen grounds only, and the logo colourway on a dark ground (8.20 on darker). NEVER on white — 1.66."
+      }
+    }
+  },
+  "logo": {
+    "note": "The Kokka K, made happy. Its curled tail already reads as a smile; the Foundation mark adds two eyes above it. The smiley face — the smile and the eyes — is exact Kokka & Company baby blue, its left end rounded like the right, so the smile itself is KokkaCo's colour — the Foundation is KokkaCo's skills, given to the community. The wordmark is hand-painted brush lettering (Caveat Brush) for warmth, against the calligraphic K.",
+    "wordmark": {
+      "compact": ["Kokka", "Foundation"],
+      "horizontal": "Kokka Foundation",
+      "font": "logos/source/fonts/CaveatBrush-Regular.ttf",
+      "licence": "SIL Open Font License 1.1 — logos/source/fonts/OFL-CaveatBrush.txt"
+    },
+    "face": {
+      "note": "Drawn in the K's own coordinate space (logos/svg/k-mark.svg, 1427 x 1462), so it scales with the K in every lockup. The smile is the K's tail; nothing is drawn for it.",
+      "eyes": [
+        { "cx": 1090, "cy": 1225, "rx": 44, "ry": 58 },
+        { "cx": 1250, "cy": 1200, "rx": 44, "ry": 58 }
+      ],
+      "smile": {
+        "note": "The smile is the K's tail from a cut across the leg onwards. The cut ends in a round cap — a circle the full width of the leg — so the left end of the smile is rounded like the ball on the right, not a straight line. The cap sits where its top is level with the top of the right ball, so the smile reads as an even U. Exact colours either side; no blend. `along` is the leg's direction at the cut, pointing into the smile.",
+        "cap": { "cx": 936, "cy": 1288, "r": 58 },
+        "along": [0.6, 0.8]
+      }
+    },
+    "accents": {
+      "note": "Logo-only colour. Not a brand primitive: never text, never UI, never a fill on a document.",
+      "kokkaBlue": { "value": "#81CCFB", "role": "Kokka & Company brand-light — the smile. Pinned to the master brand on purpose: it is KokkaCo's colour, and it changes only if KokkaCo's does." }
+    },
+    "colorways": {
+      "note": "Each part of the mark names a colour: a Foundation primitive (darker, dark, mid, light), white, or an accent. `k` is a [K, smile] pair divided at face.smile; a single colour paints the whole K one colour.",
+      "color": { "text": "dark", "k": ["dark", "kokkaBlue"], "eyes": "kokkaBlue", "role": "The primary colourway. Every white page and light slide. The baby-blue face is soft on white (1.76:1) by design — the green K and wordmark carry the mark's legibility." },
+      "reverse": { "text": "light", "k": ["light", "kokkaBlue"], "eyes": "kokkaBlue", "role": "On evergreen grounds — dark title and divider slides, dark web sections." },
+      "blue": { "text": "kokkaBlue", "k": ["kokkaBlue"], "eyes": "kokkaBlue", "role": "All Kokka & Company baby blue, on dark grounds only — the Foundation's nod to the -blue Kokka mark. Never on white." },
+      "icon": { "text": "white", "k": ["white", "kokkaBlue"], "eyes": "kokkaBlue", "role": "White K with the baby-blue face, on a forest-green tile: app icons and favicons." },
+      "forest": { "text": "dark", "k": ["dark"], "eyes": "dark", "role": "One colour, for embroidery, stamps, engraving and anywhere the full-colour mark cannot print." },
+      "white": { "text": "white", "k": ["white"], "eyes": "white", "role": "One colour, on photography under a scrim." }
+    },
+    "onLight": { "colorway": "color" },
+    "onDark": { "colorway": "reverse" },
+    "primary": "lockup-compact"
+  },
+  "organisation": {
+    "note": "Real details only. A value that is not yet confirmed is null, and every renderer prints it as a visible [placeholder] rather than inventing one.",
+    "name": "The Kokka Foundation",
+    "shortName": "Kokka Foundation",
+    "descriptor": "A Pennsylvania nonprofit corporation",
+    "address": null,
+    "addressLine": null,
+    "site": "kokkafoundation.org"
+  },
+  "legal": {
+    "disclaimer": "This document is only valid if sent from a @kokkafoundation.org address.",
+    "role": "Provenance notice, exactly as for Kokka & Company — but naming the Foundation's own domain. The Foundation's documents must never claim validity from a @kokkaco.com address: the two are separate legal entities, and the partnership framework requires separate email domains."
+  }
+}
