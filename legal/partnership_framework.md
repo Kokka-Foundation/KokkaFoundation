@@ -10,7 +10,11 @@ This document sets the structural, legal, and operational boundaries for the rel
 
 ## 1. Charitable Purpose & Tax Classification
 
-*   **Mission:** The Foundation provides civic technology, digital services, and technical capacity-building that benefit under-resourced communities in the Pittsburgh region and the public agencies that serve them. All Foundation activity, including government contracts, must advance this purpose rather than general commercial software delivery.
+*   **Mission:** The Foundation has two program areas:
+    *   **Civic technology:** civic technology, digital services, and technical capacity-building that benefit under-resourced communities in the Pittsburgh region and the public agencies that serve them.
+    *   **MAPS (Modernization and Accountability for Public Services):** lessening the burdens of government by helping public agencies deliver public services more efficiently, effectively, and transparently (Section 5).
+
+    All Foundation activity, including government contracts, must advance these purposes rather than general commercial software delivery or consulting.
 *   **Public Charity Status:** The Foundation will seek classification as a **public charity** (expected under IRC §509(a)(2)), not a private foundation. To protect that status, the Foundation will build a diversified base of support: government program revenue, grants, and individual and institutional donations, in addition to KokkaCo's in-kind support.
     *   *Why this matters:* If the Foundation were classified as a private foundation, the self-dealing rules of IRC §4941 would generally prohibit paying KokkaCo **even at cost**. That would invalidate Section 4 of this framework.
 *   **Exemption Application:** The Foundation will file the full **IRS Form 1023**, not the 1023-EZ, and will fully disclose this framework and the KokkaCo relationship in it.
@@ -21,19 +25,19 @@ This document sets the structural, legal, and operational boundaries for the rel
 
 To maintain an arm's-length relationship and satisfy the IRS **rebuttable presumption of reasonableness** (Treas. Reg. §53.4958-6), the following rules apply:
 
-*   **Independent Board Control:** The Foundation's Board of Directors has at least three members, and a majority are independent. An independent member has no financial ties to, employment with, or family relationship with KokkaCo or its owners.
+*   **Independent Board of Directors:** The Foundation's Board of Directors has at least three members, and a majority are independent directors. Acting together, the independent directors form the **Independent Board of Directors**. An independent member has no financial ties to, employment with, or family relationship with KokkaCo or its owners.
 *   **Disqualified Person Acknowledgment:** The Foundation treats KokkaCo, and any KokkaCo owner or officer serving the Foundation, as a **disqualified person** under IRC §4958.
 *   **Recusal Rule:** For any contract, pro-bono agreement, statement of work, or resource-sharing arrangement involving KokkaCo, every interested director or officer must:
     1.  formally disclose the conflict;
     2.  leave the meeting during deliberation; and
     3.  not vote.
-*   **Comparability Data:** Before approving any paid KokkaCo engagement, the independent directors must review at least **two to three written market comparables**. Examples are published rates or quotes for comparable intern or junior developer labor from unrelated firms.
+*   **Comparability Data:** Before approving any paid KokkaCo engagement, the Independent Board of Directors must review at least **two to three written market comparables**. Examples are published rates or quotes for comparable intern or junior developer labor from unrelated firms.
 *   **Contemporaneous Board Minutes:** Each approval must be recorded in the minutes before the later of (a) the next board meeting or (b) 60 days after the decision. The minutes must include:
     *   the terms approved;
     *   the directors present and voting, and those who recused;
     *   the comparability data relied upon; and
     *   the following statement:
-    > *"The independent members of the board reviewed the terms and the comparability data presented, and determined that the services and resources provided by KokkaCo are at or below fair market value, strictly serve the charitable mission of The Kokka Foundation, and provide no excess private benefit to KokkaCo or any disqualified person."*
+    > *"The Independent Board of Directors reviewed the terms and the comparability data presented, and determined that the services and resources provided by KokkaCo are at or below fair market value, strictly serve the charitable mission of The Kokka Foundation, and provide no excess private benefit to KokkaCo or any disqualified person."*
 *   **Conflict of Interest Policy:** The Foundation adopts a written conflict-of-interest policy based on the IRS sample policy, incorporating this section. Directors and officers sign an annual disclosure statement.
 
 ---
@@ -114,7 +118,50 @@ When KokkaCo donates FDE or other services at no charge:
 
 ---
 
-## 5. Intellectual Property & Marketing Boundaries
+## 5. MAPS: Modernization and Accountability for Public Services
+
+### 5.1 What the Program Covers
+
+MAPS helps a public agency get more public value from the money and staff it already has. It has two parts:
+*   **Modernization:**
+    *   replacing or retiring outdated systems, with the work performed under Section 4; and
+    *   redesigning processes to simplify how residents apply for, wait for, and receive services.
+*   **Accountability:**
+    *   operational and spending reviews that map where money and staff time go, and find duplication, unused contracts and licenses, and avoidable manual work;
+    *   defining and tracking a small set of service and cost measures; and
+    *   publishing spending and performance data that the agency approves for release, along with summaries of findings.
+
+Each engagement also trains agency staff to continue the work themselves.
+
+Every engagement follows Section 2.4 of the Bylaws: the Foundation advises, and the agency decides.
+
+### 5.2 Charitable Character
+
+*   **Cost-Recovery Pricing:** Fees charged to agencies recover the Foundation's costs and do not aim at a commercial return.
+*   **Priority to Limited-Capacity Agencies:** The Foundation gives priority to agencies, authorities, and school districts that lack the internal capacity or budget to do this work themselves.
+*   **Public Results:** The Foundation seeks each agency's agreement to publish a summary of the findings, so other public bodies can reuse the method.
+
+### 5.3 KokkaCo's Role & Conflicts of Interest
+
+*   **KokkaCo Performs the Work At Cost:** KokkaCo performs MAPS work, including reviews and any follow-on implementation, as the Foundation's subcontractor under Section 4. It is paid strictly at cost or donates the work, and each statement of work is approved under Section 2.
+*   **Foundation Follow-On Work:** If the Foundation could be engaged to carry out its own recommendation, it says so to the agency in writing when making the recommendation.
+*   **Non-Public Agency Information:** KokkaCo personnel on an engagement may not use or share non-public agency information, including budgets, vendor pricing, contract terms, and procurement plans, for any KokkaCo commercial purpose. Each such person signs a written acknowledgment before starting work.
+
+### 5.4 Agency Data & Access
+
+*   **Agency Data Stays the Agency's:** Unlike Foundation program data (Section 3), data provided by an agency remains the agency's property. It is accessed only under a written data-use agreement with the agency, used only for the engagement, and returned or destroyed when the engagement ends.
+*   **Agency Requirements:** Personnel follow the agency's own security, background-check, and confidentiality requirements for access to its systems.
+
+### 5.5 Nonpartisan Work & Lobbying Limits
+
+*   **Evidence First:** Findings are based on documented evidence and a stated method, and are presented without regard to party, candidate, or elected official.
+*   **Recommendations to Legislators:** Recommendations to a city council, county council, the General Assembly, or any other legislative body, including on appropriations, are made only as nonpartisan analysis, study, or research. Anything beyond that counts against the Foundation's lobbying limits.
+*   **Time Tracking:** Staff and KokkaCo personnel record any time spent communicating with legislators or their staff about legislation, so the Foundation can report lobbying activity on its Form 990.
+*   **No Campaign Use:** The Foundation does not prepare, time, or release findings to help or hurt any candidate.
+
+---
+
+## 6. Intellectual Property & Marketing Boundaries
 
 *   **IP Ownership:** Software developed under this framework, whether at cost or pro bono, is either:
     *   **assigned 100% to The Kokka Foundation**; or
@@ -127,11 +174,12 @@ When KokkaCo donates FDE or other services at no charge:
 
 ---
 
-## 6. Annual Review
+## 7. Annual Review
 
-Each year, the independent directors review:
+Each year, the Independent Board of Directors reviews:
 *   all KokkaCo transactions and in-kind contributions;
-*   the Foundation's public-support percentage; and
+*   the Foundation's public-support percentage;
+*   each MAPS engagement and any follow-on work by the Foundation or KokkaCo; and
 *   compliance with this framework.
 
 They record the review in the minutes. Related-party transactions are reported on the Foundation's Form 990 (Schedule L) as required.

@@ -16,13 +16,23 @@
 
 ## Article II: Purposes
 
-**2.1 Charitable Purposes.** The Foundation is organized and operated exclusively for charitable and educational purposes within the meaning of Section 501(c)(3) of the Internal Revenue Code of 1986, as amended (the "Code"). Within those purposes, the Foundation's mission is to provide civic technology, digital services, and technical capacity-building that benefit under-resourced communities in the Pittsburgh region and the public agencies and community organizations that serve them.
+**2.1 Charitable Purposes.** The Foundation is organized and operated exclusively for charitable and educational purposes within the meaning of Section 501(c)(3) of the Internal Revenue Code of 1986, as amended (the "Code"). Within those purposes, the Foundation's mission is to:
+*   (a) provide civic technology, digital services, and technical capacity-building that benefit under-resourced communities in the Pittsburgh region and the public agencies and community organizations that serve them; and
+*   (b) lessen the burdens of government by helping public agencies, primarily in the Pittsburgh region, deliver public services more efficiently, effectively, and transparently, through the Foundation's Modernization and Accountability for Public Services program ("MAPS"), which includes modernizing legacy technology, redesigning service processes, independent operational and spending reviews, performance measurement, and open public data.
 
 **2.2 No Private Benefit.** No part of the Foundation's net earnings shall inure to the benefit of, or be distributable to, any director, officer, or other private person. The Foundation may pay reasonable compensation for services actually rendered and make payments and distributions in furtherance of its purposes.
 
 **2.3 Prohibited Activities.** The Foundation shall not:
 *   (a) carry on propaganda or otherwise attempt to influence legislation, except to the extent permitted by Section 501(h) of the Code or otherwise allowed for organizations described in Section 501(c)(3); or
 *   (b) participate or intervene in any political campaign on behalf of, or in opposition to, any candidate for public office.
+
+**2.4 MAPS Program.** The Foundation shall carry out MAPS only on the following terms:
+*   (a) **Advisory Role:** the Foundation advises and assists. The public agency keeps every decision on policy, budgets, personnel, and procurement. The Foundation shall not exercise, or hold itself out as exercising, governmental authority.
+*   (b) **Nonpartisan Method:** findings and recommendations rest on documented evidence and a stated method, and are made without regard to any political party, candidate, or elected official.
+*   (c) **Legislative Limits:** any recommendation addressed to a legislative body, including on appropriations, is made only as nonpartisan analysis, study, or research, or otherwise within the limits of Section 2.3(a).
+*   (d) **Agency Data:** the Foundation accesses agency data only under a written agreement with the agency, uses it only for that engagement, protects it as the agreement requires, and returns or destroys it when the engagement ends.
+*   (e) **Transparency:** the Foundation shall seek the agency's agreement to publish a summary of each engagement's findings.
+*   (f) **Related-Party Work Through the Foundation:** a Related Party, including KokkaCo, may perform MAPS work only as the Foundation's subcontractor, on terms approved under Article VII, including the at-cost terms of Section 7.5. If the Foundation itself could be engaged to carry out a recommendation, it shall disclose that to the agency in writing when making the recommendation.
 
 ---
 
@@ -50,6 +60,8 @@
 *   (e) is not an employee or official of a government agency that is a current or prospective contracting party of the Foundation, with respect to any matter involving that agency.
 
 "Family Member" means a spouse or domestic partner, ancestor, sibling, child, grandchild, great-grandchild, or the spouse of any of them.
+
+The Independent Directors, acting together as a body, are the **"Independent Board of Directors."**
 
 **4.5 Initial Directors.** The initial directors are:
 
@@ -108,7 +120,7 @@
 
 **6.6 Treasurer.** The Treasurer oversees the Foundation's funds, books of account, and financial reporting. The Treasurer reviews all invoices from KokkaCo for conformity with approved terms before payment, and reports on the Foundation's finances at each regular meeting.
 
-**6.7 Compensation.** Officers serve without compensation unless compensation is approved by the Independent Directors under Article VII, using comparability data and a contemporaneous written record.
+**6.7 Compensation.** Officers serve without compensation unless compensation is approved by the Independent Board of Directors under Article VII, using comparability data and a contemporaneous written record.
 
 ---
 
@@ -130,8 +142,8 @@ A "Related-Party Transaction" is any contract, statement of work, purchase, leas
 *   (c) refrain from voting on, or using personal influence over, the transaction.
 
 **7.4 Related-Party Approval.** A Related-Party Transaction may be approved only if all of the following are met:
-*   (a) **Quorum:** a majority of the Independent Directors in office, but not fewer than **two (2)**, is present, without counting any Interested Person;
-*   (b) **Vote:** a majority of the Independent Directors present, who have no interest in the transaction, approve it;
+*   (a) **Quorum:** a majority of the members of the Independent Board of Directors in office, but not fewer than **two (2)**, is present, without counting any Interested Person;
+*   (b) **Vote:** a majority of the members of the Independent Board of Directors present, who have no interest in the transaction, approve it;
 *   (c) **Comparability Data:** before voting, the approving directors review appropriate data on comparable arrangements, such as at least two written market rates or quotes from unrelated providers;
 *   (d) **Finding:** the approving directors determine that the transaction is fair and reasonable to the Foundation, is at or below fair market value, and furthers the Foundation's charitable purposes; and
 *   (e) **Contemporaneous Record:** the minutes are prepared before the later of the next Board meeting or 60 days after the decision. They must record:
@@ -155,7 +167,7 @@ A "Related-Party Transaction" is any contract, statement of work, purchase, leas
 ## Article VIII: Committees
 
 **8.1 Audit and Related-Party Committee.** The Board shall have a standing Audit and Related-Party Committee composed solely of Independent Directors, with the Treasurer serving as chair. The Committee:
-*   (a) reviews proposed Related-Party Transactions and presents them, with comparability data, to the Independent Directors;
+*   (a) reviews proposed Related-Party Transactions and presents them, with comparability data, to the Independent Board of Directors;
 *   (b) reviews KokkaCo invoices, timesheets, and in-kind contribution logs at least quarterly;
 *   (c) oversees the Foundation's annual financial review or audit and its Form 990, including Schedule L; and
 *   (d) conducts the annual review of the Partnership Framework.
@@ -163,7 +175,7 @@ A "Related-Party Transaction" is any contract, statement of work, purchase, leas
 **8.2 Other Committees.** The Board may establish other committees and advisory groups by resolution. No committee may:
 *   amend these Bylaws;
 *   elect or remove directors or officers; or
-*   approve a Related-Party Transaction, except the Independent Directors acting under Section 7.4.
+*   approve a Related-Party Transaction, except the Independent Board of Directors acting under Section 7.4.
 
 ---
 
@@ -177,7 +189,7 @@ A "Related-Party Transaction" is any contract, statement of work, purchase, leas
 
 **9.4 Books and Records.** The Foundation shall keep complete and accurate books of account, minutes of all Board and committee proceedings, and a record of all in-kind contributions received, including those from KokkaCo.
 
-**9.5 Data Ownership.** All data collected through Foundation programs is the property of the Foundation. It may not be used by any Related Party for any purpose other than performing services approved under Article VII.
+**9.5 Data Ownership.** All data collected through Foundation programs is the property of the Foundation. It may not be used by any Related Party for any purpose other than performing services approved under Article VII. Data provided by a public agency remains the agency's property and is governed by Section 2.4(d) and the agency's agreement.
 
 ---
 
@@ -205,7 +217,7 @@ Upon dissolution, after paying or providing for all liabilities, the Foundation'
 
 These Bylaws may be amended or repealed by a vote of two-thirds of the directors in office, provided that:
 *   (a) written notice of the proposed amendment is given at least ten (10) days before the vote; and
-*   (b) any amendment to Section 4.3, Section 4.4, Article VII, or this Article XII also requires approval by a majority of the Independent Directors in office.
+*   (b) any amendment to Section 4.3, Section 4.4, Article VII, or this Article XII also requires approval by a majority of the members of the Independent Board of Directors in office.
 
 ---
 
