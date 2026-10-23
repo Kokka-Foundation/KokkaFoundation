@@ -67,7 +67,7 @@ lines = src.splitlines()
 
 out = []
 logo = re.search(r'<w:p><w:pPr><w:spacing w:after="320"/>.*?</w:p>', doc).group(0)
-out.append(logo.replace('w:after="320"', 'w:after="120"').replace('cx="1524000" cy="600075"', 'cx="1143000" cy="450056"'))
+out.append(logo.replace("The Kokka Foundation", "Kokka Foundation").replace('w:after="320"', 'w:after="120"').replace('cx="1524000" cy="600075"', 'cx="1143000" cy="450056"'))
 i = 0
 while i < len(lines):
     l = lines[i]; s = l.strip()
@@ -108,7 +108,7 @@ while i < len(lines):
 sect = re.search(r"<w:sectPr>.*?</w:sectPr>", doc).group(0)
 if COMPACT: sect = sect.replace('w:top="1440"', 'w:top="1000"').replace('w:bottom="1440"', 'w:bottom="1100"')
 doc = doc[:doc.find("<w:body>")] + "<w:body>" + "".join(out) + sect + "</w:body></w:document>"
-foot = zin.read("word/footer1.xml").decode().replace("Governing document", escape(FOOTER))
+foot = zin.read("word/footer1.xml").decode().replace("Governing document", escape(FOOTER)).replace("The Kokka Foundation", "Kokka Foundation")
 title = re.search(r"^# (.+)$", src, re.M).group(1)
 z = zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED)
 for it in zin.infolist():

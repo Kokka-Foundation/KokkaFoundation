@@ -1,10 +1,10 @@
 # Framework for Shared Resources, At-Cost Contracting, and Pro-Bono Services
 
-**Parties:** **KokkaCo** (for-profit technology consulting firm) and **The Kokka Foundation** (Pennsylvania nonprofit corporation, organized under IRC §501(c)(3), Pittsburgh, PA)
+**Parties:** **KokkaCo** (for-profit technology consulting firm) and **Kokka Foundation** (Pennsylvania nonprofit corporation, organized under IRC §501(c)(3), Pittsburgh, PA)
 
 **Status:** DRAFT. This is for review by Pennsylvania nonprofit counsel and a CPA before adoption by the Foundation's board.
 
-This document sets the structural, legal, and operational boundaries for the relationship between KokkaCo and The Kokka Foundation. Its purpose is to let KokkaCo contribute its technical skills to Pittsburgh communities while preventing private inurement, excess benefit transactions, and procurement conflicts.
+This document sets the structural, legal, and operational boundaries for the relationship between KokkaCo and Kokka Foundation. Its purpose is to let KokkaCo contribute its technical skills to Pittsburgh communities while preventing private inurement, excess benefit transactions, and procurement conflicts.
 
 ---
 
@@ -37,7 +37,7 @@ To maintain an arm's-length relationship and satisfy the IRS **rebuttable presum
     *   the directors present and voting, and those who recused;
     *   the comparability data relied upon; and
     *   the following statement:
-    > *"The Independent Board of Directors reviewed the terms and the comparability data presented, and determined that the services and resources provided by KokkaCo are at or below fair market value, strictly serve the charitable mission of The Kokka Foundation, and provide no excess private benefit to KokkaCo or any disqualified person."*
+    > *"The Independent Board of Directors reviewed the terms and the comparability data presented, and determined that the services and resources provided by KokkaCo are at or below fair market value, strictly serve the charitable mission of Kokka Foundation, and provide no excess private benefit to KokkaCo or any disqualified person."*
 *   **Conflict of Interest Policy:** The Foundation adopts a written conflict-of-interest policy based on the IRS sample policy, incorporating this section. Directors and officers sign an annual disclosure statement.
 
 ---
@@ -67,7 +67,7 @@ The Foundation operates its **own** digital infrastructure, separate from KokkaC
 
 ```
 ┌───────────────────┐    Contract / Grant            ┌────────────────────────┐
-│    Government     ├───────────────────────────────►│  The Kokka Foundation  │
+│    Government     ├───────────────────────────────►│    Kokka Foundation    │
 │      Agency       │◄───────────────────────────────┤  (Prime / Recipient)   │
 └───────────────────┘       Delivers Software        └───────────┬────────────┘
                                                                  │
@@ -81,7 +81,7 @@ The Foundation operates its **own** digital infrastructure, separate from KokkaC
                                                      └────────────────────────┘
 ```
 
-1.  **Prime Contract:** The prime contract or grant is exclusively between the **Government Agency** and **The Kokka Foundation**, and the agency pays the Foundation directly.
+1.  **Prime Contract:** The prime contract or grant is exclusively between the **Government Agency** and **Kokka Foundation**, and the agency pays the Foundation directly.
 2.  **Substantive Foundation Role:** The Foundation does more than pass work through to KokkaCo. It retains responsibility for project management, community engagement, requirements, data ownership, and delivery.
 3.  **Subcontract Agreement:** The Foundation engages KokkaCo under a written master services agreement and a statement of work for each project, each approved under Section 2.
 
@@ -164,7 +164,7 @@ Every engagement follows Section 2.4 of the Bylaws: the Foundation advises, and 
 ## 6. Intellectual Property & Marketing Boundaries
 
 *   **IP Ownership:** Software developed under this framework, whether at cost or pro bono, is either:
-    *   **assigned 100% to The Kokka Foundation**; or
+    *   **assigned 100% to Kokka Foundation**; or
     *   published under an approved **open-source license** (e.g., MIT, Apache 2.0).
 
     KokkaCo may not hold the software under a proprietary license or later charge the Foundation or its partners to use it.

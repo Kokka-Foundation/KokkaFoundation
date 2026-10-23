@@ -1,12 +1,20 @@
-# The Kokka Foundation
+# Kokka Foundation
 
-Working files for The Kokka Foundation, a Pennsylvania nonprofit corporation being
-organized under IRC §501(c)(3) in Pittsburgh, PA.
+Working files for Kokka Foundation, a Pennsylvania nonprofit corporation in Pittsburgh, PA,
+seeking exemption under IRC §501(c)(3).
+
+| | |
+|---|---|
+| Legal name | Kokka Foundation |
+| Entity type | Pennsylvania Domestic Nonprofit Corporation |
+| Entity No. | 0016029585 |
+| Articles of Incorporation filed | October 17, 2026 |
 
 | Folder | What's in it |
 |---|---|
 | [`brand/`](brand/README.md) | The brand kit: the smiling-K logos in every colourway, favicons, social images, colours, fonts and Word templates. |
-| [`legal/`](legal/) | Governance drafts: the bylaws (Markdown source, data file and formatted Word document) and the KokkaCo partnership framework. |
+| [`legal/`](legal/) | Governance documents, each as a Markdown source, Word document and PDF: the bylaws, the KokkaCo partnership framework, the Board Service Agreement and the Director Independence Questionnaire, with per-director copies of the last two. |
+| [`tools/`](tools/) | `build_legal.sh` regenerates every Word document and PDF in `legal/` from its Markdown source. |
 
 ## Programs
 
@@ -16,8 +24,9 @@ organized under IRC §501(c)(3) in Pittsburgh, PA.
   modernize outdated systems and processes, and account for where their money and staff time
   go. Slogan: *"If you are feeling lost, we have the MAPS."*
 
-**Everything in `legal/` is a draft for review by Pennsylvania nonprofit counsel and a
-CPA.** None of it has been adopted by the Board.
+**The bylaws and partnership framework are drafts for review by Pennsylvania nonprofit
+counsel and a CPA.** Neither has been adopted by the Board. The Board Service Agreement and
+the Independence Questionnaire are ready for directors to sign.
 
 The brand kit is copied from the Kokka design suite (`@kokka-company/design`, The Kokka
 Foundation sub-brand). Don't edit the copies here by hand: regenerate them there and copy

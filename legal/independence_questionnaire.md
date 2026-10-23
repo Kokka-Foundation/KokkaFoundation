@@ -2,7 +2,7 @@
 
 *Annual Statement · Kokka Foundation*
 
-The Bylaws of Kokka Foundation ("The Kokka Foundation," the "Foundation") require every director to complete this questionnaire each year (Sections 4.11 and 7.7). The Board uses your answers to decide who qualifies as an **Independent Director** (Section 4.4) and to manage conflicts of interest (Article VII). Your answers are kept with the Foundation's corporate records and shared only with the Board and its advisers.
+The Bylaws of Kokka Foundation (the "Foundation") require every director to complete this questionnaire each year (Sections 4.11 and 7.7). The Board uses your answers to decide who qualifies as an **Independent Director** (Section 4.4) and to manage conflicts of interest (Article VII). Your answers are kept with the Foundation's corporate records and shared only with the Board and its advisers.
 
 **How to answer.** Unless a question says otherwise, answer for **now and the past three years**. "**KokkaCo**" includes Kokka & Company and its affiliates. A "**Family Member**" is your spouse or domestic partner, ancestor, sibling, child, grandchild, or great-grandchild, or the spouse of any of them. Explain every "Yes" in Part C.
 

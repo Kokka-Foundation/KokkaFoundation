@@ -1,4 +1,4 @@
-# Bylaws of The Kokka Foundation
+# Bylaws of Kokka Foundation
 
 *A Pennsylvania Nonprofit Corporation*
 
@@ -8,7 +8,7 @@
 
 ## Article I: Name and Office
 
-**1.1 Name.** The name of the corporation is **The Kokka Foundation** (the "Foundation").
+**1.1 Name.** The name of the corporation is **Kokka Foundation** (the "Foundation").
 
 **1.2 Registered Office.** The Foundation's registered office is in Pittsburgh, Allegheny County, Pennsylvania, at the address stated in its Articles of Incorporation, as amended from time to time. The Board may establish other offices.
 
@@ -223,7 +223,7 @@ These Bylaws may be amended or repealed by a vote of two-thirds of the directors
 
 ## Certificate of Adoption
 
-I certify that these Bylaws were adopted by the Board of Directors of The Kokka Foundation on ____________________, 20____.
+I certify that these Bylaws were adopted by the Board of Directors of Kokka Foundation on ____________________, 20____.
 
 ______________________________
 Secretary

@@ -2,7 +2,7 @@
 
 *Volunteer Director · Kokka Foundation*
 
-**Kokka Foundation** ("The Kokka Foundation"), a Pennsylvania nonprofit corporation (Entity No. 0016029585) organized for charitable purposes under Section 501(c)(3) of the Internal Revenue Code (the "Foundation"), and the director named below agree as follows:
+**Kokka Foundation**, a Pennsylvania nonprofit corporation (Entity No. 0016029585) organized for charitable purposes under Section 501(c)(3) of the Internal Revenue Code (the "Foundation"), and the director named below agree as follows:
 
 **1. Service.** I agree to serve on the Foundation's Board of Directors for the term set by the Bylaws, and until my successor is elected or I resign.
 
