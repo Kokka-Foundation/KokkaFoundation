@@ -21,5 +21,5 @@
 | Director | Kokka Foundation |
 |---|---|
 | Signature: ______________________ | By: ______________________ |
-| Name: [Director name] | Shawn Krishnan, Founding Director |
+| Name: [Director name] | [Foundation signer] |
 | Date: ________________ | Date: ________________ |
