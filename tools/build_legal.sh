@@ -15,6 +15,7 @@ $R $T legal/independence_questionnaire.md "legal/Independence Questionnaire - Ko
 for n in "Shawn Krishnan" "Avhan Misra" "Ishaan Ravichander" "Joseph Kalarickal"; do
   $R $T legal/independence_questionnaire.md "legal/Independence Questionnaires/Independence Questionnaire - $n.docx" "Independence Questionnaire" compact "Director name=$n"
 done
+$R $T legal/conflict_of_interest_policy.md "legal/Conflict of Interest Policy - Kokka Foundation.docx" "Governing document"
 $R $T legal/partnership_framework.md "legal/Partnership Framework - Kokka Foundation.docx" "Governing document"
 for d in legal "legal/Board Service Agreements" "legal/Independence Questionnaires"; do
   soffice --headless --convert-to pdf --outdir "$d" "$d"/*.docx >/dev/null 2>&1

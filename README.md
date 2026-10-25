@@ -13,7 +13,7 @@ seeking exemption under IRC §501(c)(3).
 | Folder | What's in it |
 |---|---|
 | [`brand/`](brand/README.md) | The brand kit: the smiling-K logos in every colourway, favicons, social images, colours, fonts and Word templates. |
-| [`legal/`](legal/) | Governance documents, each as a Markdown source, Word document and PDF: the bylaws, the Kokka & Company partnership framework, the Board Service Agreement and the Director Independence Questionnaire, with per-director copies of the last two. |
+| [`legal/`](legal/) | Governance documents, each as a Markdown source, Word document and PDF: the bylaws, the Conflict of Interest Policy, the Kokka & Company partnership framework, the Board Service Agreement and the Director Independence Questionnaire, with per-director copies of the last two. |
 | [`tools/`](tools/) | `build_legal.sh` regenerates every Word document and PDF in `legal/` from its Markdown source. |
 
 ## Programs
@@ -24,8 +24,8 @@ seeking exemption under IRC §501(c)(3).
   modernize outdated systems and processes, and account for where their money and staff time
   go. Slogan: *"If you are feeling lost, we have the MAPS."*
 
-**The bylaws and partnership framework are drafts for review by Pennsylvania nonprofit
-counsel and a CPA.** Neither has been adopted by the Board. The Board Service Agreement and
+**The bylaws, Conflict of Interest Policy and partnership framework are drafts for review by
+Pennsylvania nonprofit counsel and a CPA.** None has been adopted by the Board. The Board Service Agreement and
 the Independence Questionnaire are ready for directors to sign.
 
 The brand kit is copied from the Kokka design suite (`@kokka-company/design`, The Kokka

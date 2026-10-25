@@ -43,7 +43,7 @@ ______________________________________________________________________________
 
 ## Part D: Certification
 
-I certify that my answers are true and complete. I have read Article VII (Conflicts of Interest and Related-Party Transactions) of the Bylaws. I agree to comply with it and with any Conflict of Interest Policy the Board adopts. I have disclosed all of my Related-Party interests, and I will tell the Board promptly in writing if any answer changes.
+I certify that my answers are true and complete. I have received, read, and understand the Foundation's Conflict of Interest Policy and Article VII of the Bylaws, and I agree to comply with them. I understand that the Foundation is charitable and, to keep its federal tax exemption, must engage primarily in activities that accomplish its tax-exempt purposes. I have disclosed all of my Related-Party interests, and I will tell the Secretary promptly in writing if any answer changes.
 
 | Director | |
 |---|---|
