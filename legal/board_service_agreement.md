@@ -8,7 +8,7 @@
 
 **2. Volunteer Service for the Public Good.** I serve as an unpaid volunteer, for the public good and the Foundation's charitable mission. I am not an employee, contractor, or agent of the Foundation, and I may resign at any time by written notice.
 
-**3. No Compensation or Private Profit.** I will receive no salary, fee, bonus, stipend, or other compensation for my service. I hold no ownership interest in the Foundation, and no part of its net earnings or assets may ever be paid or distributed to me, including on dissolution. I will not use my position, or Foundation information, relationships, or property, for personal gain or for the gain of any family member or business, including KokkaCo. I will not accept gifts or favors offered because of my role. The only payment I may receive is reimbursement of reasonable, documented expenses incurred on Foundation business, as approved under Board policy.
+**3. No Compensation or Private Profit.** I will receive no salary, fee, bonus, stipend, or other compensation for my service. I hold no ownership interest in the Foundation, and no part of its net earnings or assets may ever be paid or distributed to me, including on dissolution. I will not use my position, or Foundation information, relationships, or property, for personal gain or for the gain of any family member or business, including Kokka & Company. I will not accept gifts or favors offered because of my role. The only payment I may receive is reimbursement of reasonable, documented expenses incurred on Foundation business, as approved under Board policy.
 
 **4. Duties.** I will act in good faith and in the Foundation's best interests. I will prepare for and attend Board meetings, and follow the Foundation's Articles, Bylaws, and policies.
 

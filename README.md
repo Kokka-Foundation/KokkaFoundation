@@ -13,7 +13,7 @@ seeking exemption under IRC §501(c)(3).
 | Folder | What's in it |
 |---|---|
 | [`brand/`](brand/README.md) | The brand kit: the smiling-K logos in every colourway, favicons, social images, colours, fonts and Word templates. |
-| [`legal/`](legal/) | Governance documents, each as a Markdown source, Word document and PDF: the bylaws, the KokkaCo partnership framework, the Board Service Agreement and the Director Independence Questionnaire, with per-director copies of the last two. |
+| [`legal/`](legal/) | Governance documents, each as a Markdown source, Word document and PDF: the bylaws, the Kokka & Company partnership framework, the Board Service Agreement and the Director Independence Questionnaire, with per-director copies of the last two. |
 | [`tools/`](tools/) | `build_legal.sh` regenerates every Word document and PDF in `legal/` from its Markdown source. |
 
 ## Programs

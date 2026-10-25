@@ -4,7 +4,7 @@
 
 The Bylaws of Kokka Foundation (the "Foundation") require every director to complete this questionnaire each year (Sections 4.11 and 7.7). The Board uses your answers to decide who qualifies as an **Independent Director** (Section 4.4) and to manage conflicts of interest (Article VII). Your answers are kept with the Foundation's corporate records and shared only with the Board and its advisers.
 
-**How to answer.** Unless a question says otherwise, answer for **now and the past three years**. "**KokkaCo**" includes Kokka & Company and its affiliates. A "**Family Member**" is your spouse or domestic partner, ancestor, sibling, child, grandchild, or great-grandchild, or the spouse of any of them. Explain every "Yes" in Part C.
+**How to answer.** Unless a question says otherwise, answer for **now and the past three years**. "**Kokka & Company**" includes its affiliates. A "**Family Member**" is your spouse or domestic partner, ancestor, sibling, child, grandchild, or great-grandchild, or the spouse of any of them. Explain every "Yes" in Part C.
 
 ## Part A: About You
 
@@ -17,12 +17,12 @@ The Bylaws of Kokka Foundation (the "Foundation") require every director to comp
 
 ## Part B: Questions
 
-| # | Independence from KokkaCo (Section 4.4) | Yes | No |
+| # | Independence from Kokka & Company (Section 4.4) | Yes | No |
 |---|---|---|---|
-| 1 | Are you, or have you been, an owner, officer, director, employee, or contractor of KokkaCo? | ☐ | ☐ |
-| 2 | Are you a Family Member of any owner, officer, or director of KokkaCo? | ☐ | ☐ |
-| 3 | In any calendar year, did you receive, directly or indirectly, more than $10,000 from KokkaCo in compensation, fees, or other payments (not counting expense reimbursement)? | ☐ | ☐ |
-| 4 | Do you, a Family Member, or a business you are connected with have a business relationship with KokkaCo as a client, vendor, investor, or lender? | ☐ | ☐ |
+| 1 | Are you, or have you been, an owner, officer, director, employee, or contractor of Kokka & Company? | ☐ | ☐ |
+| 2 | Are you a Family Member of any owner, officer, or director of Kokka & Company? | ☐ | ☐ |
+| 3 | In any calendar year, did you receive, directly or indirectly, more than $10,000 from Kokka & Company in compensation, fees, or other payments (not counting expense reimbursement)? | ☐ | ☐ |
+| 4 | Do you, a Family Member, or a business you are connected with have a business relationship with Kokka & Company as a client, vendor, investor, or lender? | ☐ | ☐ |
 | 5 | Are you an employee or official of a government agency that contracts, or may contract, with the Foundation? | ☐ | ☐ |
 | # | **Conflicts of Interest (Article VII)** | **Yes** | **No** |
 | 6 | Do you or a Family Member own more than 35% of, or serve as an officer or director of, any organization that does or may do business with the Foundation? | ☐ | ☐ |

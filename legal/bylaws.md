@@ -32,7 +32,7 @@
 *   (c) **Legislative Limits:** any recommendation addressed to a legislative body, including on appropriations, is made only as nonpartisan analysis, study, or research, or otherwise within the limits of Section 2.3(a).
 *   (d) **Agency Data:** the Foundation accesses agency data only under a written agreement with the agency, uses it only for that engagement, protects it as the agreement requires, and returns or destroys it when the engagement ends.
 *   (e) **Transparency:** the Foundation shall seek the agency's agreement to publish a summary of each engagement's findings.
-*   (f) **Related-Party Work Through the Foundation:** a Related Party, including KokkaCo, may perform MAPS work only as the Foundation's subcontractor, on terms approved under Article VII, including the at-cost terms of Section 7.5. If the Foundation itself could be engaged to carry out a recommendation, it shall disclose that to the agency in writing when making the recommendation.
+*   (f) **Related-Party Work Through the Foundation:** a Related Party, including Kokka & Company, may perform MAPS work only as the Foundation's subcontractor, on terms approved under Article VII, including the at-cost terms of Section 7.5. If the Foundation itself could be engaged to carry out a recommendation, it shall disclose that to the agency in writing when making the recommendation.
 
 ---
 
@@ -53,10 +53,10 @@
 **4.3 Independent Majority.** At all times, a majority of the directors in office must be **Independent Directors**. If a vacancy causes the Board to fall below an Independent majority, the Board shall fill the vacancy with an Independent Director within 120 days. Until then, it shall not approve any Related-Party Transaction (Article VII).
 
 **4.4 Definition of Independent Director.** An "Independent Director" is a director who, currently and during the preceding three years:
-*   (a) is not, and has not been, an owner, officer, director, employee, or contractor of **KokkaCo** or any of its affiliates;
-*   (b) is not a Family Member of any owner, officer, or director of KokkaCo;
-*   (c) has not received, directly or indirectly, more than **$10,000** in any calendar year in compensation, fees, or other payments from KokkaCo, other than reimbursement of expenses;
-*   (d) does not have a material business relationship with KokkaCo, as a client, vendor, investor, or lender, that the Board determines could impair the director's independent judgment; and
+*   (a) is not, and has not been, an owner, officer, director, employee, or contractor of **Kokka & Company** or any of its affiliates;
+*   (b) is not a Family Member of any owner, officer, or director of Kokka & Company;
+*   (c) has not received, directly or indirectly, more than **$10,000** in any calendar year in compensation, fees, or other payments from Kokka & Company, other than reimbursement of expenses;
+*   (d) does not have a material business relationship with Kokka & Company, as a client, vendor, investor, or lender, that the Board determines could impair the director's independent judgment; and
 *   (e) is not an employee or official of a government agency that is a current or prospective contracting party of the Foundation, with respect to any matter involving that agency.
 
 "Family Member" means a spouse or domestic partner, ancestor, sibling, child, grandchild, great-grandchild, or the spouse of any of them.
@@ -118,7 +118,7 @@ The Independent Directors, acting together as a body, are the **"Independent Boa
 
 **6.5 Secretary.** The Secretary keeps the minutes of all Board and committee meetings, gives required notices, maintains the corporate records, and certifies Board actions.
 
-**6.6 Treasurer.** The Treasurer oversees the Foundation's funds, books of account, and financial reporting. The Treasurer reviews all invoices from KokkaCo for conformity with approved terms before payment, and reports on the Foundation's finances at each regular meeting.
+**6.6 Treasurer.** The Treasurer oversees the Foundation's funds, books of account, and financial reporting. The Treasurer reviews all invoices from Kokka & Company for conformity with approved terms before payment, and reports on the Foundation's finances at each regular meeting.
 
 **6.7 Compensation.** Officers serve without compensation unless compensation is approved by the Independent Board of Directors under Article VII, using comparability data and a contemporaneous written record.
 
@@ -129,12 +129,12 @@ The Independent Directors, acting together as a body, are the **"Independent Boa
 **7.1 Conflict of Interest Policy.** The Board shall adopt and maintain a written Conflict of Interest Policy consistent with this Article and with IRS guidance for organizations described in Section 501(c)(3). In the event of conflict, this Article controls.
 
 **7.2 Related Parties.** For purposes of these Bylaws, the following are "Related Parties":
-*   (a) **KokkaCo** and its affiliates;
+*   (a) **Kokka & Company** and its affiliates;
 *   (b) every director and officer of the Foundation;
 *   (c) Family Members of any person in (b); and
 *   (d) any entity in which any person in (b) or (c) holds more than a 35% ownership or voting interest, or serves as an officer or director.
 
-A "Related-Party Transaction" is any contract, statement of work, purchase, lease, grant, loan, resource-sharing arrangement, or in-kind arrangement between the Foundation and a Related Party. This includes all at-cost and pro-bono arrangements with KokkaCo.
+A "Related-Party Transaction" is any contract, statement of work, purchase, lease, grant, loan, resource-sharing arrangement, or in-kind arrangement between the Foundation and a Related Party. This includes all at-cost and pro-bono arrangements with Kokka & Company.
 
 **7.3 Disclosure and Recusal.** Any director or officer with an interest in a Related-Party Transaction (an "Interested Person") must:
 *   (a) disclose the interest and all material facts to the Board before it is considered;
@@ -154,9 +154,9 @@ A "Related-Party Transaction" is any contract, statement of work, purchase, leas
     *   the comparability data relied upon; and
     *   the basis for the determination.
 
-**7.5 KokkaCo At-Cost Terms.** Any paid engagement of KokkaCo shall be on a strictly at-cost basis. Payment is limited to the hourly wages of the personnel performing the work, plus the employer payroll taxes on those wages, plus direct infrastructure costs, without profit margin, markup, overhead allocation, or premium. These terms are as set out in the Partnership Framework adopted by the Board, as amended from time to time.
+**7.5 Kokka & Company At-Cost Terms.** Any paid engagement of Kokka & Company shall be on a strictly at-cost basis. Payment is limited to the hourly wages of the personnel performing the work, plus the employer payroll taxes on those wages, plus direct infrastructure costs, without profit margin, markup, overhead allocation, or premium. These terms are as set out in the Partnership Framework adopted by the Board, as amended from time to time.
 
-**7.6 Signatory Restriction.** No Interested Person may sign, authorize payment under, or approve invoices for any Related-Party Transaction in which they have an interest. KokkaCo invoices require approval by the Treasurer and one other Independent Director.
+**7.6 Signatory Restriction.** No Interested Person may sign, authorize payment under, or approve invoices for any Related-Party Transaction in which they have an interest. Kokka & Company invoices require approval by the Treasurer and one other Independent Director.
 
 **7.7 Annual Statements.** Each director, officer, and member of a committee with Board-delegated powers shall sign an annual statement affirming that the person:
 *   has received, read, and agrees to comply with the Conflict of Interest Policy; and
@@ -168,7 +168,7 @@ A "Related-Party Transaction" is any contract, statement of work, purchase, leas
 
 **8.1 Audit and Related-Party Committee.** The Board shall have a standing Audit and Related-Party Committee composed solely of Independent Directors, with the Treasurer serving as chair. The Committee:
 *   (a) reviews proposed Related-Party Transactions and presents them, with comparability data, to the Independent Board of Directors;
-*   (b) reviews KokkaCo invoices, timesheets, and in-kind contribution logs at least quarterly;
+*   (b) reviews Kokka & Company invoices, timesheets, and in-kind contribution logs at least quarterly;
 *   (c) oversees the Foundation's annual financial review or audit and its Form 990, including Schedule L; and
 *   (d) conducts the annual review of the Partnership Framework.
 
@@ -185,9 +185,9 @@ A "Related-Party Transaction" is any contract, statement of work, purchase, leas
 
 **9.2 Contracts and Instruments.** The Board may authorize any officer or agent to enter into contracts or sign instruments on behalf of the Foundation, subject to Section 7.6. Any single expenditure or contract exceeding **$10,000** requires prior Board approval.
 
-**9.3 Deposits.** Foundation funds shall be deposited in accounts in the Foundation's name, kept separate from the funds of KokkaCo or any other person.
+**9.3 Deposits.** Foundation funds shall be deposited in accounts in the Foundation's name, kept separate from the funds of Kokka & Company or any other person.
 
-**9.4 Books and Records.** The Foundation shall keep complete and accurate books of account, minutes of all Board and committee proceedings, and a record of all in-kind contributions received, including those from KokkaCo.
+**9.4 Books and Records.** The Foundation shall keep complete and accurate books of account, minutes of all Board and committee proceedings, and a record of all in-kind contributions received, including those from Kokka & Company.
 
 **9.5 Data Ownership.** All data collected through Foundation programs is the property of the Foundation. It may not be used by any Related Party for any purpose other than performing services approved under Article VII. Data provided by a public agency remains the agency's property and is governed by Section 2.4(d) and the agency's agreement.
 
@@ -209,7 +209,7 @@ A "Related-Party Transaction" is any contract, statement of work, purchase, leas
 
 ## Article XI: Dissolution
 
-Upon dissolution, after paying or providing for all liabilities, the Foundation's remaining assets shall be distributed to one or more organizations then described in Section 501(c)(3) of the Code, or to a federal, state, or local government for a public purpose. The distribution is made as the Board determines, consistent with the Foundation's purposes. No assets shall be distributed to any director, officer, or Related Party, including KokkaCo.
+Upon dissolution, after paying or providing for all liabilities, the Foundation's remaining assets shall be distributed to one or more organizations then described in Section 501(c)(3) of the Code, or to a federal, state, or local government for a public purpose. The distribution is made as the Board determines, consistent with the Foundation's purposes. No assets shall be distributed to any director, officer, or Related Party, including Kokka & Company.
 
 ---
 
