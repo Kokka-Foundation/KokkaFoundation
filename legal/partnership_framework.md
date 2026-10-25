@@ -61,7 +61,7 @@ The Foundation operates its **own** digital infrastructure, separate from Kokka 
 
 ---
 
-## 4. At-Cost Contracting: Forward Deployed Engineering (FDE) Interns
+## 4. At-Cost Contracting: Modernization Engineer Interns
 
 ### 4.1 Contract Flow for Government Work
 
@@ -76,7 +76,8 @@ The Foundation operates its **own** digital infrastructure, separate from Kokka 
                                                                  ▼
                                                      ┌────────────────────────┐
                                                      │    Kokka & Company     │
-                                                     │  (FDE Interns +        │
+                                                     │  (Modernization        │
+                                                     │   Engineer Interns +   │
                                                      │   senior supervision)  │
                                                      └────────────────────────┘
 ```
@@ -87,16 +88,16 @@ The Foundation operates its **own** digital infrastructure, separate from Kokka 
 
 ### 4.2 The At-Cost Rule
 
-Kokka & Company invoices the Foundation **strictly at cost** for Forward Deployed Engineering (FDE) Interns:
+Kokka & Company invoices the Foundation **strictly at cost** for Modernization Engineer Interns:
 
-> **Total Invoice = (FDE Intern hourly wage × hours worked) + employer payroll taxes + direct infrastructure costs**
+> **Total Invoice = (Modernization Engineer Intern hourly wage × hours worked) + employer payroll taxes + direct infrastructure costs**
 
 *   **No Margin:** Kokka & Company may not add a profit margin, markup, overhead allocation, or agency premium.
 *   **Senior Supervision:** Supervisory and review time from senior Kokka & Company staff is handled one of two ways, specified in each statement of work:
     *   (a) billed at that staff member's hourly wage plus employer payroll taxes, on the same no-margin basis; or
     *   (b) donated and recorded as an in-kind contribution.
 *   **Records & Audit:** Kokka & Company keeps timesheets, payroll records, and infrastructure receipts supporting every invoice. The Foundation, and any government agency with audit rights, may inspect them.
-*   **Interns Are Paid Employees:** FDE Interns are paid employees of Kokka & Company, compensated in compliance with the FLSA and Pennsylvania wage law. No unpaid intern labor is used on Foundation work.
+*   **Interns Are Paid Employees:** Modernization Engineer Interns are paid employees of Kokka & Company, compensated in compliance with the FLSA and Pennsylvania wage law. No unpaid intern labor is used on Foundation work.
 *   **Personnel Qualifications:** Before bidding, the Foundation confirms that the proposed intern and supervisor staffing satisfies any labor-category, qualification, or key-personnel requirements of the prime contract.
 
 ### 4.3 Procurement & Government Transparency
@@ -111,7 +112,7 @@ Kokka & Company invoices the Foundation **strictly at cost** for Forward Deploye
 
 ### 4.4 Pro-Bono (Donated) Work
 
-When Kokka & Company donates FDE or other services at no charge:
+When Kokka & Company donates the work of Modernization Engineer Interns or other services at no charge:
 *   the work is documented in a statement of work;
 *   donated hours are tracked and reported to the Foundation for its in-kind records; and
 *   Kokka & Company acknowledges that the value of donated labor is **not** a deductible charitable contribution (only out-of-pocket costs may be).

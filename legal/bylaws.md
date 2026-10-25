@@ -67,12 +67,12 @@ The Independent Directors, acting together as a body, are the **"Independent Boa
 
 | Director | Designation | Initial Term Ends |
 |---|---|---|
-| Shawn Krishnan | Founding Director (not Independent) | Annual meeting of 2029 |
-| Avhan Misra | Independent Director *(to be confirmed by independence questionnaire)* | Annual meeting of 2027 |
+| Shawn Krishnan | Founding Director (not Independent) | Annual meeting of 2028 |
+| Avhan Misra | Independent Director *(to be confirmed by independence questionnaire)* | Annual meeting of 2028 |
 | Ishaan Ravichander | Independent Director *(to be confirmed by independence questionnaire)* | Annual meeting of 2028 |
-| Joseph Kalarickal | Independent Director *(to be confirmed by independence questionnaire)* | Annual meeting of 2029 |
+| Joseph Kalarickal | Independent Director *(to be confirmed by independence questionnaire)* | Annual meeting of 2028 |
 
-**4.6 Terms.** After the initial terms, directors serve staggered **three-year** terms and until their successors are elected. A director may serve no more than three consecutive full terms. After one year off the Board, the director becomes eligible again.
+**4.6 Terms.** All initial terms end at the annual meeting of 2028. At that meeting, the Board shall elect directors to staggered terms, with as nearly as possible one-third serving one year, one-third two years, and one-third three years. After that, each director is elected for a **three-year** term. Directors serve until their successors are elected. A director may serve no more than three consecutive full terms. After one year off the Board, the director becomes eligible again.
 
 **4.7 Election.** Directors are elected by majority vote of the directors then in office at the annual meeting. The Board shall elect Independent Directors as necessary to maintain the majority required by Section 4.3.
 
