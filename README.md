@@ -14,6 +14,7 @@ seeking exemption under IRC §501(c)(3).
 |---|---|
 | [`brand/`](brand/README.md) | The brand kit: the smiling-K logos in every colourway, favicons, social images, colours, fonts and Word templates. |
 | [`legal/`](legal/README.md) | Governance documents, each as a Markdown source (`source/`), Word document (`word/`) and PDF (`pdf/`): the bylaws, the Conflict of Interest Policy, the Kokka & Company partnership framework, the Board Service Agreement and the Director Independence Questionnaire, with per-director copies of the last two. |
+| [`research-agent/`](research-agent/README.md) | The Foundation's research agent: an [Argus](https://github.com/lbx154/Argus) vertical that turns a topic and context into a reviewed IMRaD research layout. Its code and all its output are public. |
 | [`tools/`](tools/) | `build_legal.sh` regenerates `legal/word/` and `legal/pdf/` from the Markdown sources in `legal/source/`. |
 
 ## Programs

@@ -1,0 +1,771 @@
+{
+  "title": "Can free 30 m national data rank planting sites? Tree canopy and summer mid-morning land-surface temperature in mid-sized US cities",
+  "topic": "Urban tree canopy and summer land-surface temperature in mid-sized US cities.",
+  "goal": "Help mid-sized US city governments decide where tree planting would most reduce summer heat, by testing whether the free national 30 m canopy, impervious and Landsat surface temperature products can support a defensible ordering of candidate planting areas within a city — and by saying so plainly if they cannot.",
+  "research_questions": [
+    {
+      "id": "RQ1",
+      "question": "Across a small set of mid-sized US cities, how strongly is neighbourhood-scale tree canopy cover associated with summer daytime land-surface temperature once impervious surface cover is held constant?",
+      "hypothesis": "Canopy cover is associated with lower summer mid-morning surface temperature after impervious cover is held constant, but by less than the unadjusted association suggests, because the two layers covary on the cells they are measured on.",
+      "kind": "explanatory"
+    },
+    {
+      "id": "RQ2",
+      "question": "Within a single city, does that association hold steadily enough across neighbourhoods to rank candidate planting areas by the cooling they can be expected to deliver, or only steadily enough to support a city-wide statement?",
+      "hypothesis": "An ordering of blocks is the harder claim and may fail even where the city-wide association is clear, and whether one is offered turns on how far the predicted coolings spread across the city and how well fits on different parts of it agree about them. The sequence of blocks may add nothing to the canopy layer an office already holds, in which case the design says so beside the map; the degrees attached to each block are new in any case. A city-wide-only answer and a sequence that merely re-expresses the canopy layer are both legitimate and publishable outcomes.",
+      "kind": "evaluative"
+    },
+    {
+      "id": "RQ3",
+      "question": "At the block scale available from 30 m national layers, can canopy cover and impervious cover be separated well enough to attribute a temperature difference to canopy rather than to pavement?",
+      "hypothesis": "Separability is the binding constraint on the whole design rather than the four-month span or the team size, since a 30 m cell mixes crown, roof and road and the two layers are therefore measured on the cells they must be told apart on.",
+      "kind": "evaluative"
+    },
+    {
+      "id": "RQ4",
+      "question": "Does the fitted canopy response — in particular any threshold above which further canopy buys little additional cooling — take a similar enough shape across cities that one city's fit can be borrowed by another, or does borrowing cost more accuracy than a city's own uncertainty?",
+      "kind": "comparative"
+    },
+    {
+      "id": "RQ5",
+      "question": "For the blocks an ordering would prioritise, how far does the opened evidence support reading a mid-morning surface temperature as a guide to the air temperature a planting programme is actually judged on?",
+      "kind": "evaluative"
+    }
+  ],
+  "introduction": {
+    "background": [
+      {
+        "statement": "Higher tree canopy cover goes with lower land-surface temperature on 30 m Landsat cells in Seattle and Baltimore, and the size of that cooling depends both on how developed the surrounding land is and on how much canopy is already present.",
+        "sources": ["S1"]
+      },
+      {
+        "statement": "That relationship follows a nonlinear threshold rather than a straight line, and how compact a block's canopy is did not predict its temperature, which argues for measuring how much canopy a block has rather than how it is arranged.",
+        "sources": ["S1"]
+      },
+      {
+        "statement": "In Worcester, Massachusetts, a mid-sized city, satellite surface temperature agreed with near-surface air temperature more consistently at sites with more than 47 per cent canopy cover, and less consistently at sites with sparse canopy, eastern solar exposure or nearby impervious surfaces; the comparison set thirteen iButton Thermochron sensors against thirty Landsat 8 thermal images.",
+        "sources": ["S2"]
+      },
+      {
+        "statement": "In Portland, Oregon, near-surface air temperature measured by car-mounted traverse rose linearly with impervious cover and fell linearly with tree canopy cover; the canopy association grew with the radius it was measured over, reaching its greatest measurable effect at 60 m and 90 m rather than at 10 m, while impervious cover carried the stronger term for morning heat.",
+        "sources": ["S3"]
+      },
+      {
+        "statement": "A ready-made surface temperature product in Kelvin exists for Landsat 4 through 9, names urban heat island effects among its intended applications, and carries no restrictions on its use under a no-cost open data policy that has stood since 2008.",
+        "sources": ["S4"]
+      },
+      {
+        "statement": "Landsat 8 holds a 16-day repeat cycle with an equatorial crossing at 10:12 a.m. local time give or take five minutes, so every temperature available to this study is a mid-morning value; its thermal bands are natively 100 m against 30 m for the reflective bands.",
+        "sources": ["S5"]
+      },
+      {
+        "statement": "Landsat 9 holds the same mid-morning orbit: it crosses nominally at 10:12 a.m. local time give or take five minutes on the descending node, with a temporal resolution of 16 days, and its thermal bands are likewise 100 m resampled to 30 m; the two satellites together observe the same location every 8 days. A study drawing on both is therefore working at one hour rather than two, which is not true of the product's earlier missions.",
+        "sources": ["S8"]
+      },
+      {
+        "statement": "National tree canopy cover is published at 30 m as an annual series running from 1985 to 2025 for the conterminous United States, derived from Landsat and Sentinel-2 imagery together with US Forest Service inventory data.",
+        "sources": ["S6"]
+      },
+      {
+        "statement": "The companion fractional impervious surface layer gives the percent surface area of a 30-metre map pixel and is processed to 30 m on an Albers Equal Area Conic projection across the same 41 years, so the three inputs share a cell size but not a projection: a common grid is something this study must build by reprojection rather than something the products hand over.",
+        "sources": ["S7", "S6"]
+      }
+    ],
+    "gap": {
+      "statement": "No opened source establishes that the national 30 m canopy and impervious layers can be separated at block scale well enough to attribute a temperature difference to canopy rather than to pavement, and so to order planting sites within one city; nor that a canopy threshold estimated in one city can be carried into another; nor how a mid-morning surface temperature relates to the afternoon air temperature a planting programme is judged on. The nearest work sits in two large coastal cities on 30 m cells, in one mid-sized city comparing satellite values against thirteen near-surface air sensors, and in one city measuring air temperature by vehicle traverse, and none of it hands a mid-sized office an ordering of its own blocks, built from the national products it can actually obtain, at the single mid-morning hour the satellite makes available.",
+      "sources": ["S1", "S2", "S3", "S4", "S5", "S6", "S7"]
+    },
+    "significance": "A mid-sized city forestry or sustainability office holds a planting budget, chooses between candidate streets and blocks each season, and has neither a LiDAR canopy map nor a local heat study to choose with. The three products this plan uses are national, free and already published, so if they can support an ordering of blocks then every such office can produce one; and if they cannot, that is worth knowing before a season's budget is committed to an ordering that cannot discriminate. The design is arranged so that either answer is publishable and useful, and so that whichever answer arrives stays bounded to what was actually measured: summer land-surface temperature at a fixed mid-morning overpass, not the afternoon air temperature that decides who suffers in a heat wave."
+  },
+  "methods": {
+    "design": "An observational, cross-sectional comparison across a small, purposively chosen set of mid-sized US cities, built entirely from published national products and carried out at the block scale those products allow.\n\nMid-sized is set operationally as an incorporated place with a population between 100,000 and 500,000 at the most recent decennial census that is also a principal city of its metropolitan area. No opened source offers a population band or a sampling frame, so the band is argued from the capability the design assumes rather than borrowed. The lower bound is roughly where a city carries dedicated forestry or sustainability staff with a planting budget to direct, which is the reader this work exists for. The upper bound excludes the cities large enough to have commissioned their own LiDAR canopy mapping and heat-mapping campaigns, since the absence of exactly those is the premise of the whole design; a city that already owns a sub-metre canopy map has no need of this method and would not test it. Both bounds rest on a pattern rather than a law, so M1 records for every candidate city whether a forestry or sustainability post with a planting budget to direct can actually be found, and whether the city already publishes a canopy map derived from its own flights, in each case naming the department page, budget document or published map the determination came from. That turns the claim behind each bound into something the selection step observes and reports as holding or failing, rather than an assumption the design leans on silently. The principal-city condition keeps suburbs of large metropolitan areas out, because their heat and canopy are governed by a built fabric and a planting authority that are not their own. The band is a reasoned choice rather than a standard, and it is stated so that a reader can see which cities the eventual claim covers and substitute a different band knowingly.\n\nThe analysis unit is a 120 m cell, four by four native 30 m cells, and the argument that fixes that number is the instrument's own. Landsat 8 and Landsat 9 both carry their thermal bands at a native 100 m while the delivered product is resampled to 30 m, so a cell finer than about 100 m is not an independent thermal measurement of its own block however the product is gridded; 120 m is the smallest multiple of the native grid that reaches that footprint. That argument lands on 120 m by itself, and it is the binding one.\n\nA second consideration points the same way without fixing the number, and it is worth saying how far it reaches. A single 30 m cell mixes tree crown, roof and road, and Ralls and colleagues found canopy's association with near-surface air temperature growing with the radius it was measured over and greatest at 60 m and 90 m rather than at 10 m. That is a reason to work above the native cell: the one opened study that varied the scale found the canopy signal strengthening as the scale coarsened. It is not a calibration of the right scale for a surface temperature. The scale at which canopy best predicts near-surface air temperature is set by how far air mixes and is shaded upwind of a sensor, while the scale at which canopy relates to a radiometric surface temperature is set by what the instrument sees inside its footprint, and there is no reason the two should land on the same radius. A second mismatch sits underneath it: those radii are buffers drawn around sample points, which smooth and which are centred on the thing being measured, whereas a 120 m cell belongs to a fixed partition centred on nothing in particular, so a cell mean is not the same quantity as a 60 m-radius buffer mean around a block and the coincidence that a 120 m square has an inscribed circle of exactly 60 m speaks to extent rather than to the quantity. This plan sets aside two whole routes rather than let an air-temperature result stand in for a surface one, and the same discipline is turned on itself here: the air-temperature scaling result is grounds for working above the native cell, and the thermal footprint is what chooses 120 m.\n\nNeighbouring cells still draw partly on shared detector footprints even at 120 m, which is carried below as a threat rather than treated as settled. The discrimination measure in M5 is recomputed at 240 m, where coarsening changes the analysis scale and the footprint sharing together, so that recomputation is a sensitivity to scale as well as to footprint sharing and cannot attribute a change to one rather than the other.\n\nThe design is staged, and the stages are ordered so the study can fail early and say so. Whether canopy and impervious cover can be separated at this scale is measured first and decides what follows: a city that fails the separability condition contributes to the city-wide statement and to no ordering. Only then is the association fitted, then its steadiness within a city tested, then its transfer between cities, and finally the ordering is labelled with how far the surface-temperature proxy is supported for the blocks it prioritises. Every decision rule is fixed before the temperature data are examined. Each route below is a bet with its reasons attached, open to being overturned by what an earlier stage shows.\n\nSeveral routes ask what cooling a fixed increment of canopy would imply for a block, and that increment is declared here, once and in advance, because the half-degree floor in R5 is the only absolute bar anywhere in this design and a floor has no stringency until the quantity it stands over has a scale. The increment is ten percentage points of canopy cover, added to whatever a cell already carries.\n\nThree things recommend that size, and none of them requires knowing where the cities' canopy cover actually lies. It is the width of one bin on the canopy axis of the ten by ten lattice M3 uses to define common support, so the increment is a step from one occupied bin to the next and the design does not carry two different step sizes for the same axis. It is a quarter of the forty percentage points of canopy range a city must occupy at some single level of pavement before R1 lets it pass, so in any city that passes the increment is small against the range over which the fit is supported. And it sits well below the 47 per cent canopy level Elmes and colleagues report as the point above which satellite and near-surface air readings agreed more consistently, so adding it to a sparsely canopied block does not by itself carry that block across the one landmark this study borrows from the literature.\n\nWhat ten percentage points stands for on the ground follows from the cell. A 120 m cell covers 1.44 hectares, so the increment is about 1,400 square metres of additional crown over a block: the canopy a street-tree planting along a block's frontages would add once the trees have grown, on a horizon of a decade or two. That reading is a declared interpretation and not a measured one — no source opened for this plan fixes how much crown a planting delivers or how long it takes — and nothing in the analysis depends on it. What the analysis does depend on is that the number is fixed before any temperature scene is examined, which is the whole point of declaring it here rather than choosing it once the canopy distributions are in view.\n\nThe floor is not equally stringent under every model form, and that is worth stating beside the floor itself. Under the interaction form the predicted cooling is proportional to the increment, so doubling the increment doubles the spread and halves the floor's stringency. Under an additive smooth the predicted cooling is the difference of the fitted curve across the increment, so doubling it changes the spread by however much the curve bends over the wider step, which is no fixed factor at all. R5 therefore reports its pass-or-fail outcome at 0.25, 0.5 and 1.0 degrees Celsius rather than at the declared floor alone, so that a reader who would set a different bar can see which cities their bar admits without anything being refitted.\n\nFour secondary analyses are pre-committed below, and together they are the part of the plan most exposed to a team of one or two who must also write the study up: M3 rebuilds the whole assembly in the opposite resampling order, M5 recomputes the discrimination measure at 240 m, and the fitted association is reported again with the minimum scene count raised and again on the subset of cells whose canopy is stable across adjacent years. The order in which they give way is fixed here rather than settled by whatever is left in the last fortnight. The opposite assembly order cannot be dropped, because R1 already makes a city's passing conditional on the two orders agreeing and without it the separability condition cannot be applied as written. The 240 m recomputation cannot be dropped in any city offered an ordering, since it is the only check that tells a spread between blocks from the instrument's own footprint sharing, and the ordering is the thing an office would act on. The two re-reportings of the association are the ones that give way, the raised scene count first and the canopy-stability subset second, because each qualifies the RQ1 association rather than deciding whether a city receives an ordering. If either is dropped, the study says so where its threat is recorded and reports that threat as unaddressed, rather than letting the omission pass as though the check had been made and had found nothing.",
+    "routes": [
+      {
+        "id": "M1",
+        "rqs": ["RQ1", "RQ4"],
+        "approach": "Choose the study cities purposively, for the widest contrast the population band allows",
+        "data_sources": [
+          {
+            "name": "Decennial census population counts for incorporated places",
+            "access": "published without charge by the US Census Bureau; used only to apply the population band, with no claim in this plan resting on it",
+            "public": true
+          },
+          {
+            "name": "National Land Cover Database annual tree canopy cover, 30 m",
+            "access": "downloadable without charge from the Multi-Resolution Land Characteristics Consortium",
+            "public": true,
+            "url": "https://www.mrlc.gov/data"
+          },
+          {
+            "name": "Candidate cities' own department pages, adopted budget documents and published canopy maps",
+            "access": "published without charge by each city; used only to record what each candidate carries, and reported with the document each determination came from",
+            "public": true
+          }
+        ],
+        "sampling": "Three to five cities inside the population band, chosen to span the widest contrast the band allows on two axes that bear directly on the question: summer climate regime, and the spread of existing canopy cover across the city. The candidate list, the band applied to it, what was found for each candidate on the two conditions below, and the reason each city was chosen or set aside are written down and published before any temperature scene is downloaded.",
+        "analysis": "No statistical analysis. The selection rule is recorded and applied in advance, and the resulting set is published together with the cities considered and set aside, so the selection can be argued with rather than inferred from the result.\n\nTwo facts are recorded for every candidate city alongside its population, each naming the document the determination came from. The first is whether the city already publishes a canopy map derived from its own flights, which is what the upper bound of the population band assumes of cities above it. The second is whether the city carries a forestry or sustainability post with a planting budget to direct, read from its own department pages and adopted budget documents, which is what the lower bound assumes of cities above it. Recording each city by city makes both bounds something this step observes and can report as holding or failing, rather than assumptions the design leans on silently. A candidate that fails the second has no office of the kind this work is written for, and saying so is part of showing whom the eventual claim serves.",
+        "rationale": "The study can afford a handful of cities. Spent on contrast, those cities can say something about whether a relationship fitted in one place survives in another, which is the transfer question an office actually faces when it reads this literature. Spent on representativeness they would say almost nothing, because a handful cannot stand for a national class however it is drawn.",
+        "alternatives": [
+          "Convenience selection by whichever cities are quickest to assemble, carried below as the rejected route M9",
+          "A probability sample drawn from a national frame of places inside the band, carried below as the rejected route M10",
+          "Selection from a published heat-vulnerability or urban-heat-island ranking, carried below as the rejected route M11",
+          "A single city studied in more depth, which would answer the within-city question better and the transfer question not at all"
+        ],
+        "status": "accepted"
+      },
+      {
+        "id": "M2",
+        "rqs": ["RQ1", "RQ3"],
+        "approach": "Assemble a block-scale table of summer surface temperature, canopy and impervious cover on one projection",
+        "data_sources": [
+          {
+            "name": "Landsat Collection 2 Level-2 surface temperature",
+            "access": "downloadable without charge from the US Geological Survey under its open data policy",
+            "public": true,
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+          },
+          {
+            "name": "National Land Cover Database annual tree canopy cover, 30 m",
+            "access": "downloadable without charge from the Multi-Resolution Land Characteristics Consortium",
+            "public": true,
+            "url": "https://www.mrlc.gov/data"
+          },
+          {
+            "name": "Annual NLCD Collection 1.2 fractional impervious surface, 30 m",
+            "access": "downloadable without charge from the US Geological Survey EROS archive",
+            "public": true,
+            "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-land-cover-annual-nlcd-collection-12-fractional-impervious"
+          }
+        ],
+        "sampling": "Every Landsat Collection 2 Level-2 surface temperature scene from Landsat 8 or Landsat 9 covering each chosen city between 1 June and 31 August, across the five most recent summers for which all three products are published, retained where the quality band marks a cell clear of cloud and cloud shadow.\n\nThe product itself is generated for Landsat 4 through 9, and the restriction to the two current missions is deliberate, because the hour is what makes this a mid-morning study and the hour is sourced for exactly those two. The Landsat 8 page gives a 16-day repeat cycle with an equatorial crossing at 10:12 a.m. local time give or take five minutes; the Landsat 9 mission page gives the same nominal crossing on the descending node with a temporal resolution of 16 days, the two satellites together observing a location every 8 days. For the earlier missions in the product's span no page opened for this plan states a crossing hour, so a scene from one of them would enter the table carrying an hour the study cannot source. Any such scene falling inside the window is set aside and the number set aside is reported per city.\n\nCanopy and impervious layers are taken for the matching years, so a cell's cover is the cover of the summer its temperature came from.",
+        "analysis": "Reproject the surface temperature scenes onto the Albers Equal Area Conic grid the land cover layers already use, rather than the reverse, so that the two layers which must be separated are never resampled. Convert the stored temperature values with the published scaling and work in degrees Celsius. Mask cells flagged cloudy or shadowed. Average each cell over the retained scenes within a summer and then across summers, carrying the count of contributing scenes as a column and split by mission, so that how much of a cell's mean rests on each satellite is visible rather than taken to be even. Canopy and impervious cover are averaged over the same five summers, each year's cover paired with that year's temperature before either is averaged, and each cell additionally carries the range its canopy cover spans across those five years, so that the stability screen described in the threats below can be applied without refitting. Aggregate all three layers from 30 m to 120 m by averaging, and write one table per city with one row per 120 m cell.",
+        "rationale": "The three products share a cell size but arrive on different projections, so a resampling step stands between them and any table. Which layer is resampled is not a neutral choice: mixing canopy or impervious values at cell edges would compound, at exactly the block scale where the ordering has to work, the confound that RQ3 exists to measure. Reprojecting temperature instead leaves the two contested layers untouched. Averaging over several summers rather than reading a single date keeps the weather of one morning out of a cell's value, and the retained scene count makes the thinness of a cell's evidence visible instead of hidden. Restricting the missions belongs to the same discipline: the narrowing to a single mid-morning hour is the strongest commitment this study makes, and it is only as good as the sourcing of that hour.",
+        "alternatives": [
+          "Retain every mission the Collection 2 product covers, which would lengthen the record and raise the scene count per cell, but would put scenes in the table at hours no source opened here fixes, weakening the one narrowing the whole study rests on",
+          "Resample the canopy and impervious layers onto the temperature grid instead, which is simpler to script but blurs the two layers that must be told apart; it is retained in M3 as a sensitivity comparison rather than as the main assembly",
+          "Use single-date scenes rather than a multi-summer mean, which would be more sensitive to the weather of a particular morning",
+          "Use census block groups as the unit, which speaks the office's language but makes a cell's canopy fraction and mean temperature depend on polygon size and shape"
+        ],
+        "status": "accepted"
+      },
+      {
+        "id": "M3",
+        "rqs": ["RQ3"],
+        "approach": "Measure the canopy-impervious confound at the analysis scale, before anything is fitted",
+        "data_sources": [
+          {
+            "name": "National Land Cover Database annual tree canopy cover, 30 m",
+            "access": "downloadable without charge from the Multi-Resolution Land Characteristics Consortium",
+            "public": true,
+            "url": "https://www.mrlc.gov/data"
+          },
+          {
+            "name": "Annual NLCD Collection 1.2 fractional impervious surface, 30 m",
+            "access": "downloadable without charge from the US Geological Survey EROS archive",
+            "public": true,
+            "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-land-cover-annual-nlcd-collection-12-fractional-impervious"
+          },
+          {
+            "name": "Landsat Collection 2 Level-2 surface temperature",
+            "access": "downloadable without charge from the US Geological Survey under its open data policy",
+            "public": true,
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+          }
+        ],
+        "sampling": "Every 120 m cell in each city that carries at least the minimum count of contributing scenes set in M2, with no exclusion on cover, so that the joint distribution is seen whole before any region of it is set aside.",
+        "analysis": "For each city: the joint distribution of canopy and impervious cover across cells; the correlation between the two; the variance inflation factor for every term in the centred three-term model of M4, so that the identifiability of the interaction is measured and not only that of the two main effects; and the common-support region.\n\nThat region is defined here in full, because the condition built on it decides whether a city yields an ordering at all and so cannot be settled once the data are in view. The canopy-impervious plane is divided into bins ten percentage points wide on each axis, giving a ten by ten lattice. A bin counts as occupied if at least thirty of the city's analysis cells fall in it, a floor set so that no bin's behaviour is decided by a handful of blocks. The common-support region is the union of the occupied bins, and a city has common support adequate for an ordering only if those bins span at least four canopy bins, forty percentage points, within some single impervious bin, and at least four impervious bins within some single canopy bin. Without both spans the city holds no range over which canopy varies while pavement is held still, or the reverse, and no fitted separation of the two would mean anything there.\n\nThe same quantities are then recomputed on an assembly that resamples the land cover layers onto the temperature grid instead, so the consequences of the resampling choice can be seen rather than assumed away. All of this is computed and reported before any fitted canopy term is interpreted.",
+        "rationale": "The brief names this confound as the risk most likely to decide whether the question can be answered at all, and nothing in the opened literature measures it. Canopy and impervious cover are measured on the same cells they have to be separated on, so an ordering fitted where the two cannot be told apart would attribute to canopy what belongs to pavement and would send trees to the wrong blocks with a confident number attached. Measuring the confound first makes that failure a reportable result instead of a silent one.",
+        "alternatives": [
+          "Assume separability and rely on the regression's standard errors to reveal collinearity, which risks reading non-identification as ordinary noise",
+          "Break the confound with a city-specific LiDAR canopy map, which the public-data and four-month constraints exclude",
+          "Drop the impervious term so that the canopy term is identified by construction, which would answer a different question from the one asked"
+        ],
+        "status": "accepted"
+      },
+      {
+        "id": "M4",
+        "rqs": ["RQ1", "RQ4"],
+        "approach": "Fit the canopy response to summer surface temperature city by city, letting it depend on how paved the block is",
+        "data_sources": [
+          {
+            "name": "Landsat Collection 2 Level-2 surface temperature",
+            "access": "downloadable without charge from the US Geological Survey under its open data policy",
+            "public": true,
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+          },
+          {
+            "name": "National Land Cover Database annual tree canopy cover, 30 m",
+            "access": "downloadable without charge from the Multi-Resolution Land Characteristics Consortium",
+            "public": true,
+            "url": "https://www.mrlc.gov/data"
+          },
+          {
+            "name": "Annual NLCD Collection 1.2 fractional impervious surface, 30 m",
+            "access": "downloadable without charge from the US Geological Survey EROS archive",
+            "public": true,
+            "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-land-cover-annual-nlcd-collection-12-fractional-impervious"
+          }
+        ],
+        "sampling": "Cells inside the common-support region of each city. A city that fails the separability condition is fitted as well, because a city-wide statement remains available to it, but on all of its cells rather than on the common-support region, since restricting a city to a region it barely occupies would be a fit to almost nothing; the failure and the different cell set are stated wherever that city's statement appears, and its output feeds no ordering.",
+        "analysis": "A per-city regression of a cell's summer mean surface temperature on its canopy cover, its impervious cover and the interaction between them, with both predictors centred so that the main effects and the interaction can be read and their identifiability measured separately.\n\nThree nested forms are fixed in advance and fitted: additive and linear in canopy; additive with the canopy term a penalised smooth; and the interaction form, in which the canopy response is allowed to differ with how paved the block is. They are compared by prediction error on spatially blocked folds rather than by a fit statistic computed on the cells that trained them. Intervals come from a spatial block bootstrap, since neighbouring cells are not independent draws. Cities are fitted separately rather than pooled.\n\nThe interaction is not decoration and not a device for rescuing an ordering. Jung and colleagues report the size of the canopy cooling depending both on how much canopy is already present and on the level of development around it; a smooth canopy term represents the first of those, an additive model represents the second not at all, and impervious cover is this study's measure of development. The additive forms are kept as full candidates because they may well predict better, because which form predicts best is itself worth reporting, and because what an adopted form can support is decided in R5 by the measured spread of predicted cooling and the agreement between folds rather than by the form's name.",
+        "rationale": "Jung and colleagues report the canopy-temperature relationship taking a nonlinear threshold form rather than a straight line, so the form has to be tested here and not assumed; Ralls and colleagues report impervious cover as the stronger term for morning heat, which is the hour this study is confined to, so impervious cover belongs in the model rather than absorbed into the canopy term. Fitting per city rather than pooling is what makes RQ4 askable at all: a pooled fit with city adjustments would hide the between-city difference that is the object of the question.",
+        "alternatives": [
+          "A single pooled model with city fixed effects, which is more efficient but conceals the between-city variation in the canopy term that RQ4 asks about",
+          "Ordinary standard errors computed as if cells were independent, which would overstate precision under the spatial autocorrelation summer temperature plainly has",
+          "Adopt the threshold form reported for Seattle and Baltimore, or the 47 per cent canopy level reported for Worcester, as a given rather than a question, which is precisely the transfer this study is testing",
+          "An additive model with no interaction, which is simpler and may well predict better, and whose implied cooling from the declared canopy increment is then a function of the block's own canopy cover alone. What follows from that depends on the additive form. Under the linear form the function is a constant, so every block is assigned the same cooling and there is no sequence to read. Under a smooth whose marginal cooling runs monotonically across the canopy range the city occupies, the sequence of blocks is the canopy sequence, which an office could read off the canopy layer — though the degrees attached to it could not be. Under a smooth that bends back somewhere inside that range, neither statement holds and the sequence is the fit's own. The additive forms are therefore retained as full candidates, for RQ2 as much as for RQ1, and what an adopted form can support is settled in R5 by the measured spread and fold agreement rather than by the form's name"
+        ],
+        "status": "accepted"
+      },
+      {
+        "id": "M5",
+        "rqs": ["RQ2"],
+        "approach": "Test whether the fitted relationship, and the ordering of blocks it implies, hold across the city",
+        "data_sources": [
+          {
+            "name": "Landsat Collection 2 Level-2 surface temperature",
+            "access": "downloadable without charge from the US Geological Survey under its open data policy",
+            "public": true,
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+          },
+          {
+            "name": "National Land Cover Database annual tree canopy cover, 30 m",
+            "access": "downloadable without charge from the Multi-Resolution Land Characteristics Consortium",
+            "public": true,
+            "url": "https://www.mrlc.gov/data"
+          },
+          {
+            "name": "Annual NLCD Collection 1.2 fractional impervious surface, 30 m",
+            "access": "downloadable without charge from the US Geological Survey EROS archive",
+            "public": true,
+            "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-land-cover-annual-nlcd-collection-12-fractional-impervious"
+          }
+        ],
+        "sampling": "The same cells as M4, partitioned into spatially disjoint folds large enough that cells in different folds lie further apart than the distance over which summer surface temperature stays correlated, which is estimated from the data before the folds are cut.",
+        "analysis": "Refit the adopted specification on each fold. From each fold's fit, predict for every cell in the city the temperature difference that the declared canopy increment implies there, and keep that prediction in degrees Celsius rather than reducing it to a rank.\n\nR4 forbids reading a fitted value outside the canopy range a city's cells occupy at a given level of pavement, and for a cell already near the top of that range the increment carries the prediction past it. Those cells are identified before anything else is computed — a cell is one of them if its canopy cover plus the increment exceeds the occupied canopy range at its own impervious level — and they take no part in the two quantities below. Their share is reported, and R6 draws them in the shade it already keeps for cells it cannot place.\n\nSetting them aside is not neutral for the spread that follows, and the plan says so rather than letting it pass. The excluded cells are the high-canopy ones, and under a saturating curve those are the cells carrying the smallest predicted cooling, so removing them lifts the tenth percentile and narrows the very spread the floor is measured against. Under the interaction form the direction is less predictable, since the exclusion is made on canopy while the spread comes from pavement. The share set aside is therefore reported beside the spread rather than in a note, so that a reader can judge how much of the measured spread the exclusion could account for.\n\nTwo quantities follow from the remaining cells, and an ordering requires both. The first is discrimination: the spread of the predicted coolings across those cells, read as the gap between the ninetieth and the tenth percentile. The second is stability: the cell-by-cell disagreement between the coolings predicted by disjoint folds, summarised as the median absolute difference in degrees Celsius. Rank correlation between the fold orderings and the overlap of their top deciles are computed and published alongside, as description rather than as criteria, for the reason set out below.\n\nEach fold's ordering is also compared with the ordering from a single city-wide fit, and with the ordering given by canopy cover alone, so that whether the fit or the attention to within-city variation buys anything over simply reading the canopy layer is asked rather than assumed. The agreement with the canopy-alone ordering is more than description where an additive form is adopted: it is the quantity that tells a reader whether the sequence of blocks carries anything the canopy layer does not, and R6 prints it beside the map.",
+        "rationale": "The office's decision is a choice between blocks, so what has to be steady is what the study tells it about those blocks, and refitting on spatially disjoint parts of the city asks the question that matters: would this have come out the same had it been fitted on a different part of town.\n\nThe criterion is stated in degrees Celsius rather than in ranks because, in the cases most likely to arise, rank agreement cannot fail in the way that matters here. Under an additive fit the cooling a cell is assigned depends on that cell's own canopy cover and on nothing else. If the fitted curve is a straight line, that cooling is the same number in every cell: there is no order to agree on at all, and the spread the discrimination condition measures is exactly zero, so the case excludes itself without any rule about model form. If the curve is a smooth whose marginal cooling runs monotonically across the range the city occupies, every fold reproduces the canopy sequence and the folds agree on rank by construction, however far apart their curves lie in magnitude; a rank criterion would pass automatically there and would in truth be measuring the canopy map rather than the fit. Only where a smooth bends back inside the occupied range do the folds' orderings carry information of their own, and a criterion that works in one of those three cases and fails silently in the other two is not a criterion. Magnitudes can disagree while ranks agree, and that is precisely the failure an office would feel, since it acts on how much cooling a block is said to deliver and not only on where the block sits in a list. Discrimination is tested beside stability for the mirror reason: an ordering whose predicted coolings are all but identical across the city separates nothing, however faithfully it is reproduced.\n\nThis is also the honest alternative to mapping a varying coefficient, because spatially smooth omitted structure manufactures a varying coefficient but does not manufacture agreement in magnitude between fits on disjoint folds.",
+        "alternatives": [
+          "A locally weighted coefficient surface, carried below as the rejected route M8",
+          "A single city-wide coefficient reported with an ordering and no stability test, which would present an untested ordering to an office as a recommendation",
+          "Random rather than spatially blocked folds, which would let each fold borrow strength from its neighbours and make any ordering look steadier than the city warrants",
+          "Judge stability by rank correlation between the fold orderings alone, which under an additive linear fit has no order to correlate, and which under an additive smooth whose marginal cooling runs monotonically across the occupied canopy range passes by construction because every fold reproduces the canopy sequence, and which therefore cannot distinguish a steady estimate of cooling from no estimate at all"
+        ],
+        "status": "accepted"
+      },
+      {
+        "id": "M6",
+        "rqs": ["RQ4"],
+        "approach": "Cross-apply each city's fitted canopy response to the other cities and price what borrowing costs",
+        "data_sources": [
+          {
+            "name": "Landsat Collection 2 Level-2 surface temperature",
+            "access": "downloadable without charge from the US Geological Survey under its open data policy",
+            "public": true,
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+          },
+          {
+            "name": "National Land Cover Database annual tree canopy cover, 30 m",
+            "access": "downloadable without charge from the Multi-Resolution Land Characteristics Consortium",
+            "public": true,
+            "url": "https://www.mrlc.gov/data"
+          },
+          {
+            "name": "Annual NLCD Collection 1.2 fractional impervious surface, 30 m",
+            "access": "downloadable without charge from the US Geological Survey EROS archive",
+            "public": true,
+            "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-land-cover-annual-nlcd-collection-12-fractional-impervious"
+          }
+        ],
+        "sampling": "Every ordered pair of cities that passed the separability condition, each pair evaluated on the cells of the receiving city that lie inside its own common-support region and inside the region of the canopy-impervious plane the donor city's own fit actually covers.",
+        "analysis": "Plot each passing city's fitted canopy response at a shared set of impervious levels, the quartiles of impervious cover pooled across the cities, so that responses are compared at like pavement rather than averaged over unlike cities, each line drawn only across the canopy range its own city occupies at that level. Then apply each city's fitted response surface to every other city's cells and compute prediction error against the receiving city's own fit, using the spread of that city's own fold-to-fold prediction error as the yardstick for how much loss a borrowed fit may cost before it stops being usable.",
+        "rationale": "This is the first thing the brief leaves open and the question an office asks in practice: can I use the number from the paper, or do I need my own analysis? A transferable response would be the single most useful thing this study could report, because it would serve every office that cannot run the analysis. A non-transferable one is a direct warning against the borrowing that the published thresholds invite. Pricing transfer in prediction error, against the receiving city's own uncertainty, answers it in the units of the decision.",
+        "alternatives": [
+          "A pooled model with city interaction terms, whose significance test answers whether cities differ but not how much accuracy borrowing costs, which is the practical question",
+          "Take the threshold reported for Seattle and Baltimore, or the 47 per cent canopy level reported for Worcester, as given and apply it, which is the untested transfer this route exists to examine",
+          "Compare only the shapes of the fitted curves by eye, which would turn a quantitative question into an impression"
+        ],
+        "status": "accepted"
+      },
+      {
+        "id": "M7",
+        "rqs": ["RQ5"],
+        "approach": "Label the ordering with where the surface-temperature proxy stands on its weakest published ground",
+        "data_sources": [
+          {
+            "name": "National Land Cover Database annual tree canopy cover, 30 m",
+            "access": "downloadable without charge from the Multi-Resolution Land Characteristics Consortium",
+            "public": true,
+            "url": "https://www.mrlc.gov/data"
+          },
+          {
+            "name": "Landsat Collection 2 Level-2 surface temperature",
+            "access": "downloadable without charge from the US Geological Survey under its open data policy",
+            "public": true,
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+          }
+        ],
+        "sampling": "The cells each passing city's ordering would place in its top decile, reported against the canopy distribution of the whole city so the prioritised blocks can be seen in context.",
+        "analysis": "Tabulate the canopy cover of the prioritised cells and report the share sitting below the canopy level at which Elmes and colleagues found satellite surface temperature and near-surface air readings to agree least well in Worcester. That level is used as a published landmark on the canopy axis and as a label printed beside the ordering; it enters no calculation, adjusts no rank, and is reported together with the single city and the thirteen sensors it came from. Every output carries the hour and the quantity of the temperature it rests on.",
+        "rationale": "The study measures a quantity the audience is not judged on, at an hour that is not the one they care most about, and no opened source bridges the two for the same place and hour. A field campaign would close the gap and is excluded by the four-month span, the team size and the public-data constraint. What remains within reach is to state, in the same table as the ordering, where the proxy stands on its weakest published ground — and the one opened mid-sized-city comparison puts that precisely in the sparsely canopied blocks a planting programme would prioritise, which makes the label load-bearing rather than decorative.",
+        "alternatives": [
+          "Convert surface temperature differences into air temperature differences with a factor from the literature, carried below as the rejected route M13",
+          "Run a field campaign of near-surface air-temperature loggers, which the four-month span, the team size and the public-data constraint all exclude",
+          "Say nothing about the gap and let the ordering be read as a heat ordering, carried below as the rejected route M12"
+        ],
+        "status": "accepted"
+      },
+      {
+        "id": "M8",
+        "rqs": ["RQ2"],
+        "approach": "Map a locally weighted coefficient surface and order blocks by the local canopy coefficient",
+        "data_sources": [
+          {
+            "name": "Landsat Collection 2 Level-2 surface temperature",
+            "access": "downloadable without charge from the US Geological Survey under its open data policy",
+            "public": true,
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+          },
+          {
+            "name": "National Land Cover Database annual tree canopy cover, 30 m",
+            "access": "downloadable without charge from the Multi-Resolution Land Characteristics Consortium",
+            "public": true,
+            "url": "https://www.mrlc.gov/data"
+          }
+        ],
+        "sampling": "Every 120 m cell in a city, each neighbouring cell weighted by distance under a fitted bandwidth.",
+        "analysis": "A geographically weighted regression of summer mean surface temperature on canopy and impervious cover, yielding a canopy coefficient at every cell, with candidate blocks ordered by their local coefficient.",
+        "rationale": "It is the obvious way to let a relationship vary across a city, it is common in this literature, and it produces a map an office can read directly and act on without statistical training.",
+        "alternatives": [
+          "Spatially blocked refitting with agreement measured between disjoint folds, which is the live route M5"
+        ],
+        "status": "rejected",
+        "rejection_reason": "Smoothly correlated daytime residuals cannot distinguish a varying relationship from a varying error. Everything this design leaves out of a block's mid-morning summer temperature — building height and the shadows it throws, roof and pavement material, soil moisture, local wind — itself varies smoothly across a city and so enters the residual as smooth spatial structure. A locally weighted fit returns a smoothly varying canopy coefficient whether or not the relationship actually varies, and nothing in its output separates the two cases. The resulting map would look like local knowledge, would be read as local knowledge, and would direct a planting budget on that reading. Within-city variation is therefore tested in M5, where instability has to show itself as disagreement in degrees Celsius between fits on spatially disjoint folds, which smooth omitted structure does not manufacture."
+      },
+      {
+        "id": "M9",
+        "rqs": ["RQ1", "RQ4"],
+        "approach": "Select the study cities by whichever mid-sized cities can be assembled fastest",
+        "data_sources": [
+          {
+            "name": "Decennial census population counts for incorporated places",
+            "access": "published without charge by the US Census Bureau; used only to apply the population band, with no claim in this plan resting on it",
+            "public": true
+          }
+        ],
+        "sampling": "Whichever places inside the band the team already knows, has worked in, or can obtain supporting layers for with least effort.",
+        "analysis": "None beyond the selection itself; the fitted analysis would proceed as in the live routes.",
+        "rationale": "It is the cheapest selection rule available and it would leave more of the four months for the analysis, which is where the design's real difficulty lies.",
+        "alternatives": [
+          "Purposive selection for contrast inside a declared band, which is the live route M1"
+        ],
+        "status": "rejected",
+        "rejection_reason": "The cities that are quickest to assemble are the ones that already carry local canopy and heat work, which is the opposite of the office this study exists to serve, so the method would be tested where it is least needed. A set assembled on reachability also cannot be argued to stand for anything beyond itself, and it would make RQ4 unanswerable in practice: any similarity between such cities is as easily explained by whatever circumstance put them within reach as by anything about canopy and heat."
+      },
+      {
+        "id": "M10",
+        "rqs": ["RQ1", "RQ4"],
+        "approach": "Draw the study cities at random from a national frame of places inside the population band",
+        "data_sources": [
+          {
+            "name": "Decennial census population counts for incorporated places",
+            "access": "published without charge by the US Census Bureau; used only to apply the population band, with no claim in this plan resting on it",
+            "public": true
+          }
+        ],
+        "sampling": "A random draw of three to five places from the frame of all incorporated places inside the band.",
+        "analysis": "None beyond the draw; estimates would afterwards be reported with design-based weights as though they described the frame.",
+        "rationale": "It is the only selection rule that would formally license a statement about mid-sized US cities as a class, which is how the primary question is phrased.",
+        "alternatives": [
+          "Purposive selection for contrast inside a declared band, which is the live route M1"
+        ],
+        "status": "rejected",
+        "rejection_reason": "The study can carry a handful of cities in four months, and a random handful has no power to support an inferential statement about the class it came from; the design-based weights would dress three to five cities in a precision the sample does not have, which is worse than declining the claim outright. The draw would also surrender the one property the design can control. A random handful is most likely to return cities of similar climate and similar canopy range, so RQ4 would be asked of the easiest available case and a negative answer would be close to unobtainable. Representativeness is out of reach at this size; contrast is within reach, and contrast is what the transfer question needs."
+      },
+      {
+        "id": "M11",
+        "rqs": ["RQ1"],
+        "approach": "Select the study cities from a published heat-vulnerability index or urban-heat-island ranking",
+        "data_sources": [
+          {
+            "name": "Decennial census population counts for incorporated places",
+            "access": "published without charge by the US Census Bureau; used only to apply the population band, with no claim in this plan resting on it",
+            "public": true
+          },
+          {
+            "name": "Landsat Collection 2 Level-2 surface temperature",
+            "access": "downloadable without charge from the US Geological Survey under its open data policy",
+            "public": true,
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+          }
+        ],
+        "sampling": "The highest-ranked places inside the population band, taken in rank order until the affordable number is reached.",
+        "analysis": "None beyond the selection; the fitted analysis would proceed as in the live routes.",
+        "rationale": "It would put the work where heat is worst and planting most urgent, and it would borrow an inclusion rule that someone else has already defended in public.",
+        "alternatives": [
+          "Purposive selection for contrast inside a declared band, which is the live route M1"
+        ],
+        "status": "rejected",
+        "rejection_reason": "The ranking used to select is a function of the outcome being studied. Conditioning the sample on heat makes the canopy-temperature association estimated inside it the association among hot places rather than among mid-sized cities, and this design has no way to recover the difference. The hottest places are also likely to share the built form and the climate that put them at the top, which collapses exactly the contrast RQ4 needs. The urgency such a ranking captures is real and is a good reason to publish results for those cities, but it is not a rule for selecting cities in which to estimate a relationship."
+      },
+      {
+        "id": "M12",
+        "rqs": ["RQ5"],
+        "approach": "Report the fitted surface temperature differences as the temperature a resident would feel",
+        "data_sources": [
+          {
+            "name": "Landsat Collection 2 Level-2 surface temperature",
+            "access": "downloadable without charge from the US Geological Survey under its open data policy",
+            "public": true,
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+          }
+        ],
+        "sampling": "The same cells as the live routes.",
+        "analysis": "The same fits, relabelled as air temperature and titled as a heat ordering.",
+        "rationale": "It is the quantity the audience actually wants, and it would make the output directly usable in a planting decision without the reader having to translate anything.",
+        "alternatives": [
+          "State the hour and the quantity on every output and label where the proxy is weakest, which is the live route M7"
+        ],
+        "status": "rejected",
+        "rejection_reason": "Surface temperature and air temperature are related and not interchangeable, and the fixed mid-morning overpass widens the gap: an ordering of the radiometric temperature of roofs, roads and crowns at about ten in the morning can be right about surfaces and wrong about the people who are hottest at four in the afternoon. Relabelling would hand an office a confident number for a quantity this study never measured, and the one opened mid-sized-city comparison places the weakest agreement between satellite and near-surface air readings precisely in the sparsely canopied blocks a planting programme would target, so the error would be largest where the number would be used. The hour and the quantity therefore travel with every output, and the gap is labelled in M7 rather than closed by wording."
+      },
+      {
+        "id": "M13",
+        "rqs": ["RQ5"],
+        "approach": "Convert fitted surface temperature differences into air temperature differences with a published factor",
+        "data_sources": [
+          {
+            "name": "Landsat Collection 2 Level-2 surface temperature",
+            "access": "downloadable without charge from the US Geological Survey under its open data policy",
+            "public": true,
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+          }
+        ],
+        "sampling": "The ordered cells in each passing city.",
+        "analysis": "Multiply each fitted surface temperature difference by a surface-to-air coefficient taken from the literature and report the product as the expected change in air temperature.",
+        "rationale": "A single arithmetic step with a citation behind it would turn the measured quantity into the quantity the audience is judged on, which is what the decision needs.",
+        "alternatives": [
+          "Report the surface quantity as measured and label where its correspondence to air temperature is least supported, which is the live route M7",
+          "Estimate the factor inside this study from its own observations, which is impossible here because the study holds no air temperature observations at all"
+        ],
+        "status": "rejected",
+        "rejection_reason": "No opened source bridges mid-morning surface temperature and afternoon air temperature for the same place and hour, so any factor would be carried in from another city, another season, another hour and another canopy regime. The one opened mid-sized-city comparison reports that the satellite-to-air correspondence is itself uneven across the canopy gradient this study is ordering, which is exactly the condition under which a single multiplier is wrong in a way that varies with the thing being ranked, and so distorts the order rather than merely shifting the scale. The product would also carry the apparent precision of the fitted difference together with the unstated error of the borrowed factor, with nothing in the output to show a reader which is which."
+      },
+      {
+        "id": "M14",
+        "rqs": ["RQ2", "RQ3"],
+        "approach": "Publish only the cities where a stable ordering could be produced and set the rest aside",
+        "data_sources": [
+          {
+            "name": "Landsat Collection 2 Level-2 surface temperature",
+            "access": "downloadable without charge from the US Geological Survey under its open data policy",
+            "public": true,
+            "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+          },
+          {
+            "name": "National Land Cover Database annual tree canopy cover, 30 m",
+            "access": "downloadable without charge from the Multi-Resolution Land Characteristics Consortium",
+            "public": true,
+            "url": "https://www.mrlc.gov/data"
+          }
+        ],
+        "sampling": "Only the subset of cities passing both the separability condition and the stability condition.",
+        "analysis": "The same analysis as the live routes, reported selectively.",
+        "rationale": "A write-up offering a working method in three cities reads as more useful to an office than one reporting the same method failing in two of them, and negative cases are harder to write and harder to place.",
+        "alternatives": [
+          "Publish every city with its outcome, including the cities where no ordering could be supported, which is what the live routes do"
+        ],
+        "status": "rejected",
+        "rejection_reason": "The cities where the method fails are the most informative part of the result for this audience. An office deciding whether to spend a season on this analysis needs to know how often 30 m national layers cannot separate canopy from pavement and in what kind of city that happens; publishing only the successes would make the method look more dependable than the evidence supports and would set other offices up to spend on it. The brief commits the study to reporting honestly where the evidence supports only a city-wide statement, and everything in this project is published in any case. Declining to offer an ordering that the stability condition rejects is a different matter altogether: that outcome is itself published, as the study's answer for that city."
+      }
+    ],
+    "ethics": "Every input is a published national product and no individual is observed, so the study carries no human-subjects obligation in the ordinary sense and holds no personal data. Its ethical weight lies elsewhere. A planting programme directs a public good, and an ordering produced here would influence which neighbourhoods receive it. The quantity ordered is the radiometric temperature of roofs, roads and tree crowns at about ten in the morning, not the afternoon air temperature that determines who suffers in a heat wave, and the two are related without being interchangeable. The study therefore states the hour and the quantity on every table, figure and map; it refuses to present surface temperature as air temperature; and it declines to convert between them with a factor borrowed from another place and hour. Where the proxy stands on its weakest published ground — the sparsely canopied blocks a planting programme would prioritise — it says so beside the ordering rather than in a footnote. It also publishes the cities in which no ordering could be supported, since an office deciding whether to adopt this method needs those cases most, and omitting them would leave the method looking better than the evidence makes it. No outcome is withheld on the ground that it is unhelpful, inconvenient or unflattering to the design.",
+    "threats_to_validity": [
+      {
+        "threat": "The cities are chosen for contrast rather than drawn, so nothing estimated in them is an estimate for mid-sized US cities as a class, and a reader may take the set for a sample.",
+        "mitigation": "The band, the selection rule and the cities considered and set aside are published before any temperature data are downloaded; every cross-city statement is written as a statement about these cities; and the only transfer evidence offered is the explicit cross-application in M6 rather than an implied generalisation.",
+        "routes": ["M1", "M6"]
+      },
+      {
+        "threat": "The common grid is built rather than inherited: temperature arrives on one projection and the land cover layers on another, so a resampling step stands between the products and the table, and resampling canopy or impervious cover mixes their values at cell edges exactly where the two must be separated.",
+        "mitigation": "Temperature is reprojected onto the land cover grid so the two contested layers are never resampled, aggregation to 120 m happens before any model is fitted, and M3 recomputes every separability measure on the opposite assembly order so the consequence of the choice is visible in the record.",
+        "routes": ["M2", "M3"]
+      },
+      {
+        "threat": "The 16-day repeat and summer cloud thin the usable scenes unevenly across a city and between cities, so one cell's summer mean may rest on far fewer observations than its neighbour's while looking identical in the table.",
+        "mitigation": "The count of contributing scenes is carried as a column and split by mission, a minimum count is required for inclusion, and the fitted association is reported again with the minimum raised so a reader can see whether it depends on the thinly observed cells. That re-reporting is the first of the secondary analyses the design names as giving way if time runs short; if it is dropped, this threat is reported as unaddressed rather than left looking checked.",
+        "routes": ["M2", "M4"]
+      },
+      {
+        "threat": "Canopy and impervious cover are measured on the same 30 m cells they must be separated on, so the canopy term can quietly absorb what belongs to pavement and produce an ordering that is confidently wrong.",
+        "mitigation": "M3 measures the confound before anything is fitted, and the separability condition fixed in advance decides whether a city yields an ordering at all; a city that fails contributes a city-wide statement and no ordering, and the failure is reported rather than remedied by dropping the impervious term.",
+        "routes": ["M3", "M4", "M5"]
+      },
+      {
+        "threat": "Summer surface temperature is strongly autocorrelated in space, so standard errors computed as if cells were independent would overstate precision, and any resampling that ignores distance would make an ordering look steadier than the city warrants.",
+        "mitigation": "Intervals come from a spatial block bootstrap, folds are cut so that cells in different folds lie beyond the estimated correlation range, and stability is judged on agreement between orderings fitted on spatially disjoint folds rather than on a within-sample statistic.",
+        "routes": ["M4", "M5"]
+      },
+      {
+        "threat": "The canopy and impervious layers are themselves modelled products derived from Landsat and Sentinel-2, the same family of observations the temperature comes from, so errors in the explanatory layers may not be independent of the temperature being explained.",
+        "mitigation": "The shared provenance is stated with the result, and the association is reported again on the subset of cells whose canopy value is stable across adjacent years of the annual series, since cells whose mapped cover flickers between years are where the layer's own error is largest. That re-reporting is the last of the secondary analyses in the order the design fixes for giving way under time pressure; if it is dropped, this threat is reported as unaddressed rather than left looking checked.",
+        "routes": ["M2", "M4", "M6"]
+      },
+      {
+        "threat": "Every temperature in the study is a mid-morning value and the quantity that matters to the audience is afternoon air temperature, so an ordering can be right about surfaces at ten and wrong about people at four.",
+        "mitigation": "The claim is narrowed rather than caveated: the hour and the quantity appear in the title, in the question, and on every table, figure and map; M7 reports where even the surface-to-air correspondence is least supported; and no conversion between the two is offered under any outcome.",
+        "routes": ["M4", "M5", "M7"]
+      },
+      {
+        "threat": "Fitting the canopy term flexibly and then choosing between forms invites fitting the noise, and a threshold can be produced by a smooth that is free enough to find one.",
+        "mitigation": "The two forms are fixed in advance, the comparison is made by prediction error on spatially blocked folds rather than on the cells that trained the fit, and the straight line stands unless the flexible form beats it by more than the spread of that error across folds.",
+        "routes": ["M4", "M6"]
+      },
+      {
+        "threat": "Landsat 8 and Landsat 9 both carry their thermal bands at a native 100 m while the product is delivered resampled to 30 m, so even at a 120 m analysis cell neighbouring cells draw partly on the same detector footprint. The instrument compresses the true contrast between adjacent blocks before any model sees it, which bears directly on whether block-scale ordering is supportable at all, and is a different matter from the spatial correlation of summer temperature itself.",
+        "mitigation": "The analysis cell is set at 120 m on the strength of the footprint alone, that being the smallest multiple of the native 30 m grid which reaches it; the air-temperature scaling result is why the study works above the native cell at all and is not treated as a calibration of the right scale for a surface temperature. The discrimination measure in M5 is computed again at 240 m, where footprint sharing between neighbouring cells is slight, so that a spread which survives coarsening can be told from one that does not — though coarsening moves the analysis scale and the footprint sharing together, so the recomputation is a sensitivity to both and cannot attribute a change to either. The constraint is stated in the limitations beside the overpass hour rather than left inside the methods.",
+        "routes": ["M2", "M4", "M5"]
+      },
+      {
+        "threat": "The ordering RQ2 asks about is built from the cooling the declared canopy increment implies, and under an additive fit that quantity depends on the block's own canopy cover and on nothing else. Where the fitted curve is a straight line the cooling is one number for the whole city and there is no sequence; where it is a smooth whose marginal cooling runs monotonically across the range the city occupies, the sequence of blocks is the canopy sequence — something a forestry office can already produce without this study, and something no rank-based stability test can detect, since every fold reproduces it. The degrees attached to that sequence are not available from the canopy layer, so the risk here is narrower than it first looks: that a reader takes the sequence for the study's contribution.",
+        "mitigation": "Discrimination and stability are judged in degrees Celsius rather than in ranks for exactly this reason, and that disposes of the linear case on its own, since a cooling identical in every cell has a spread of zero and cannot reach any positive floor. Where an additive smooth is adopted and the measured conditions in R5 are met, the ordering is offered and R6 prints beside it the rank agreement with the ordering by canopy cover alone, with the statement that where that agreement is near perfect the sequence of blocks adds nothing to the canopy layer and only the magnitudes are new. The interaction form remains the only form under which the predicted cooling can vary for a reason other than the block's own canopy, and which form was adopted is reported with every ordering.",
+        "routes": ["M4", "M5"]
+      },
+      {
+        "threat": "The only opened evidence on how satellite surface temperature tracks near-surface air temperature in a mid-sized city comes from a single city and thirteen sensors, which is thin ground for the label M7 attaches to an ordering.",
+        "mitigation": "The label is reported as a published landmark from one named city with its sensor count stated alongside, it enters no calculation and adjusts no rank, and the discussion treats its thinness as a limitation on the labelling rather than as a reason to omit the label.",
+        "routes": ["M7"]
+      }
+    ]
+  },
+  "results_plan": [
+    {
+      "id": "R1",
+      "rqs": ["RQ3"],
+      "routes": ["M1", "M2", "M3"],
+      "output": "table",
+      "description": "One row per study city: the correlation between canopy and impervious cover across its 120 m cells, the variance inflation factor for every term in the centred three-term model, the number of occupied bins with the canopy and impervious spans they cover, the share of cells falling inside the common-support region, and each of those quantities recomputed under the opposite assembly order, alongside the city's population, whether it already publishes a canopy map derived from its own flights, whether it carries a forestry or sustainability post with a planting budget to direct, the document each of those two determinations came from, and the contrast axis it was chosen for.",
+      "decision_rule": "A city passes to the ordering stage only if three conditions hold, all computed before any fitted canopy term is interpreted: its occupied bins span at least forty percentage points of canopy cover within some single impervious bin and at least forty percentage points of impervious cover within some single canopy bin; at least half its cells fall inside the common-support region; and no term in the centred three-term model carries a variance inflation factor of 5 or more. The two span conditions and the share are the ones expected to decide, and the inflation factor is recorded as a backstop rather than as the test — but less firmly than the arithmetic for two predictors alone would suggest. For the two centred main effects a factor below 5 is simply a canopy-impervious correlation below 0.894, which a city would have to be unusual to exceed. The bar as written, however, applies to every term in the centred three-term model, and the term whose identifiability actually decides whether RQ2 can be asked is the interaction, whose inflation after centring turns on the shape of the joint distribution of canopy and impervious cover rather than on their correlation alone. It may therefore bind more often than the two-predictor reading implies, and which term triggered it is reported whenever it does. A city that fails is carried forward for the city-wide statement in R3 and excluded from R5, R6 and R8, and its failure is reported as an outcome rather than remedied by dropping the impervious term. If the two assembly orders disagree about whether a city passes, the city is treated as failing and the disagreement is reported."
+    },
+    {
+      "id": "R2",
+      "rqs": ["RQ3"],
+      "routes": ["M3"],
+      "output": "figure",
+      "description": "One panel per city showing the joint distribution of canopy cover and impervious cover across its 120 m cells as a two-dimensional density, with the ten by ten lattice of bins drawn over it, the occupied bins shaded, the common-support region outlined and the cell count in each bin printed.",
+      "decision_rule": "The outlined region is the only part of the canopy-impervious plane in which a later fitted temperature difference is read as attributable to canopy; no prediction is reported for a cell outside it, whatever value the fitted model would return there, and the unreported share is stated."
+    },
+    {
+      "id": "R3",
+      "rqs": ["RQ1"],
+      "routes": ["M4"],
+      "output": "table",
+      "description": "Per city, the fitted canopy, impervious and interaction terms with spatial-block-bootstrap intervals, under each of the three forms fixed in advance — additive and linear, additive with a smooth canopy term, and the interaction form — with the out-of-sample prediction error of each on spatially blocked folds and the number of cells and contributing scenes behind each fit.",
+      "decision_rule": "A more elaborate form is adopted for a city only if it lowers out-of-sample prediction error relative to the simpler one by more than the spread of that error across folds. The additive linear form is the default and stands unless beaten, and the interaction form must beat the better of the two additive forms on those same terms. Whichever form is adopted, every term is reported with its interval, and an interval spanning zero is written as this design not having separated that term from zero in that city, never as the absence of an effect. The adopted form carries into R5, where it governs what the predicted cooling is able to vary with and therefore what R5's measured conditions are able to find, and where an additive smooth carries an extra statement alongside anything offered. Which form was adopted is reported with every output that rests on it."
+    },
+    {
+      "id": "R4",
+      "rqs": ["RQ1"],
+      "routes": ["M4"],
+      "output": "figure",
+      "description": "One panel per city plotting fitted summer mean mid-morning surface temperature against canopy cover, with a separate line at each quartile of the city's impervious cover so that any dependence of the canopy response on how paved the block is can be seen rather than averaged away, with spatial-block-bootstrap bands and a rug showing where the city's cells actually lie inside the common-support region.",
+      "decision_rule": "Each line is drawn only across the canopy range the city's own cells occupy inside the common-support region at that impervious level, those ranges are stated in the caption, and no value is read off or quoted beyond them; where a band's width exceeds the fitted change across the whole plotted range, the line is annotated to say the curve does not constrain the relationship at that level of pavement."
+    },
+    {
+      "id": "R5",
+      "rqs": ["RQ2"],
+      "routes": ["M4", "M5"],
+      "output": "table",
+      "description": "Per passing city, the adopted model refitted on each spatially disjoint fold; the cooling the declared ten-percentage-point increment of canopy implies for every cell under each fold's fit; the share of cells set aside because that increment would carry them past the canopy range R4 protects at their own level of pavement; the spread of the predicted coolings across the remaining cells, as the gap in degrees Celsius between the ninetieth and the tenth percentile; the median absolute disagreement in degrees Celsius between the predictions of disjoint folds; the same spread recomputed at 240 m; which of the three model forms was adopted; and, reported beside these as description, the rank correlation between fold orderings, the overlap of their top deciles, and the agreement of each fold's ordering with the ordering from a single city-wide fit and with the ordering given by canopy cover alone.",
+      "decision_rule": "An ordering is offered to a city when two measured conditions hold together, whichever of the three forms was adopted. The city must discriminate: the ninetieth-to-tenth-percentile spread of predicted cooling must reach at least 0.5 degrees Celsius, a floor fixed in advance as the smallest difference between two blocks a planting programme could reasonably act on, which is a judgement about decisions rather than an estimate, and which has a scale because the increment it is measured against is declared in the design. And the city must be stable: the median absolute disagreement between disjoint folds must be no more than a third of that spread. No condition is placed on which model form was adopted, and the additive linear form needs none of its own: the cooling it predicts is the same number in every cell, so its spread is exactly zero and it cannot reach any positive floor. What an additive fit can support is thereby settled by measurement rather than by assumption, which matters because the opened literature reports the canopy cooling depending on how much canopy a block already carries, and an additive smooth is the form that reproduces exactly that. The floor is not equally stringent under every form — the predicted spread is proportional to the increment under the interaction form, and under an additive smooth it follows the curvature of the fitted curve across the increment — so the pass-or-fail outcome is reported at 0.25, 0.5 and 1.0 degrees Celsius as well as at the declared floor, and a reader who would set a different bar can see which cities it admits without anything being refitted. Where an additive smooth is the adopted form and an ordering is offered, the rank agreement between that ordering and the ordering by canopy cover alone is published beside it, with the statement that where the agreement is near perfect the sequence of blocks adds nothing an office could not read off the canopy layer, and that what the study contributes there is the degrees attached to each block rather than their order. Where discrimination fails, the study publishes that outcome as its answer for that city, namely that the evidence supports a city-wide statement about canopy and summer mid-morning surface temperature but cannot separate candidate blocks; where stability fails, it reports that the ordering would not have come out the same had it been fitted on a different part of town. The rank statistics are published in every case and are never the basis of this decision."
+    },
+    {
+      "id": "R6",
+      "rqs": ["RQ2"],
+      "routes": ["M5"],
+      "output": "map",
+      "description": "For each city meeting the conditions of R5, the candidate blocks shaded by the summer mid-morning surface temperature difference the declared ten-percentage-point increment of canopy implies there, in degrees Celsius rather than by rank, every shaded cell carrying the fold-to-fold disagreement in its predicted value. Three kinds of cell are drawn as unplaced rather than shaded: those outside the common-support region, those the increment would carry past the canopy range R4 protects at their own level of pavement, and those whose folds disagree too far for a value to be given. Where the adopted form is an additive smooth, the rank agreement between this map's ordering and the ordering by canopy cover alone is printed beside the map.",
+      "decision_rule": "The map title names the hour and the quantity — summer mid-morning land-surface temperature — and the legend is in degrees Celsius, so that a reader compares magnitudes rather than positions in a list. Every cell carrying a value is drawn with the fold-to-fold disagreement in that value, and a cell whose disagreement exceeds half the city's ninetieth-to-tenth-percentile spread is given no value. The unplaced cells share one undifferentiated shade, whether they are unplaced for lying outside the common-support region, for the increment carrying them past the canopy range R4 protects at their own level of pavement, or for the folds disagreeing too far about them; the legend names the three reasons and the count under each is stated, so that a block the study cannot place is visible as unplaced and a reader can see why. Where the adopted form is an additive smooth, the rank agreement with the ordering by canopy cover alone is printed beside the map, and where that agreement is near perfect the caption says plainly that the sequence of blocks could be read off the canopy layer and that what this map adds is the magnitude attached to each. The legend states that no cell's value is a claim about air temperature."
+    },
+    {
+      "id": "R7",
+      "rqs": ["RQ4"],
+      "routes": ["M6"],
+      "output": "figure",
+      "description": "The fitted canopy responses of all passing cities drawn on common axes at a shared set of impervious levels, the quartiles of impervious cover pooled across the cities, each line shown only over the canopy range its own city occupies at that level, with the cities' contrast axes labelled so a reader can see what distinguishes any pair.",
+      "decision_rule": "Transfer is judged by R8 and not by the appearance of this figure; the figure fixes the comparison and is published whether the curves resemble one another or not, with any apparent agreement over a range that only one city occupies marked as unsupported."
+    },
+    {
+      "id": "R8",
+      "rqs": ["RQ4"],
+      "routes": ["M6"],
+      "output": "table",
+      "description": "Every ordered pair of passing cities: the out-of-sample prediction error when the donor city's fitted response surface is applied to the receiving city's cells, against the error of the receiving city's own fit and against that city's fold-to-fold error spread.",
+      "decision_rule": "A fitted response surface is treated as transferable between two cities only if borrowing raises prediction error by less than the receiving city's own fold-to-fold error spread. Where borrowing costs more than that in any pair, the study states that a canopy response estimated in one of these cities cannot be carried into another, and offers no single figure or threshold for mid-sized cities as a class."
+    },
+    {
+      "id": "R9",
+      "rqs": ["RQ5"],
+      "routes": ["M7"],
+      "output": "table",
+      "description": "For the blocks each city's ordering would prioritise, their canopy cover distribution and the share sitting below the canopy level at which the Worcester comparison placed the weakest agreement between satellite surface temperature and near-surface air readings, reported beside the same distribution for the city as a whole.",
+      "decision_rule": "The share is reported whatever it turns out to be, and it never adjusts a rank. Where more than half of the prioritised blocks sit below that level, the ordering is published with a statement on the same page that the blocks it prioritises are the blocks in which the one opened mid-sized-city comparison placed the satellite value least consistent with near-surface air temperature; where fewer do, the claim is not widened on that basis."
+    },
+    {
+      "id": "R10",
+      "rqs": ["RQ5"],
+      "routes": ["M7"],
+      "output": "narrative",
+      "description": "A standing statement of what the study measured and what it did not, carried on every table, figure and map: the quantity is land-surface temperature at the Landsat 8 and Landsat 9 overpass, nominally 10:12 a.m. local time, averaged over summer scenes; it is neither air temperature nor the late-afternoon peak, and the study holds no observation of either.",
+      "decision_rule": "The statement is attached to every output before release and any output that cannot carry it is not released; no conversion between surface and air temperature is offered under any outcome, and no wording that implies one is used in a title, caption or legend."
+    }
+  ],
+  "discussion": {
+    "interpretations": [
+      {
+        "rqs": ["RQ1"],
+        "if": "the canopy term is negative with an interval clear of zero in every city once impervious cover is held constant",
+        "then": "the association the brief assumes survives the one adjustment most likely to dissolve it, and the question moves on to whether it is steady enough to act on; the claim stays at summer mid-morning land-surface temperature and is not widened to heat as a resident experiences it"
+      },
+      {
+        "rqs": ["RQ1"],
+        "if": "the canopy term's interval is clear of zero in some cities and spans zero in others",
+        "then": "the association is established in part of this small set and not in the rest, and the reading that matters is whether the cities without it are the same cities where M3 could not tell canopy from pavement; if they are, the limit is the data's resolution rather than the relationship, and the study says which of the two it has run into"
+      },
+      {
+        "rqs": ["RQ1"],
+        "if": "no city yields a canopy term distinguishable from zero once impervious cover is held constant",
+        "then": "within the resolution of these national products the pavement term carries what looked like a canopy effect, and the honest statement to a planting office is that this evidence base does not support planting for mid-morning summer surface cooling; the study reports that and does not retreat to the unadjusted association, which would answer an easier question than the one asked"
+      },
+      {
+        "rqs": ["RQ2"],
+        "if": "the predicted cooling spreads across the city by at least the declared floor and agrees in magnitude between spatially disjoint folds, under whichever of the three forms was adopted",
+        "then": "an ordering can be offered in degrees Celsius with each block's fold-to-fold disagreement drawn beside it, so that a user sees the precision as well as the position. What the ordering carries beyond the canopy layer depends on the form: under the interaction form the spread comes from how paved a block is, so the sequence itself holds information the canopy layer does not; under an additive smooth the rank agreement against the canopy-alone ordering says how much of the sequence was available already. The degrees attached to each block are new either way, and they are what an office acts on"
+      },
+      {
+        "rqs": ["RQ2"],
+        "if": "the predicted cooling agrees between folds but spreads only narrowly across the city",
+        "then": "the city has a real average relationship and too little spread between its blocks for an ordering to discriminate, so the right product is the city-wide statement; this is a useful answer rather than a failure, because it stops a programme spending on an ordering that cannot tell its candidates apart"
+      },
+      {
+        "rqs": ["RQ2"],
+        "if": "the predicted cooling disagrees in magnitude between spatially disjoint folds while the fold orderings still agree on rank",
+        "then": "the folds share a sequence without sharing a quantity, and an office acting on the magnitudes would be acting on a number that depends on which half of the city happened to fit it; the ordering is withheld and the disagreement published. What the shared sequence is depends on the adopted form, and the study says which rather than assuming. Where the form is an additive smooth whose marginal cooling runs monotonically across the range the city occupies, what the folds share is the canopy sequence, and the study has reproduced the canopy map rather than arrived at a steady estimate of cooling. Where the fitted curve bends back inside that range, the sequence the folds share is their own, and their agreement on it is evidence about the fits rather than about the canopy layer. Either way this is precisely the case a rank criterion on its own would have passed"
+      },
+      {
+        "rqs": ["RQ2"],
+        "if": "an additive form predicts best, so the cooling implied by the declared canopy increment depends on the block's own canopy cover alone",
+        "then": "what follows depends on which additive form it is, and the study says which. Under the linear form the implied cooling is one number for the whole city, the spread is zero, and no ordering is offered because there is nothing to order; what remains of value is the magnitude attached to the canopy response, which belongs to RQ1 rather than to RQ2. Under a smooth, an ordering is offered if the measured spread and fold agreement meet the conditions in R5, and the rank agreement against the ordering by canopy cover alone is published with it: where that agreement is near perfect the sequence of blocks is one a forestry office could produce from the canopy layer without this study, and the study says so plainly, its contribution there being the degrees attached to each block rather than their order; where the fitted curve bends back inside the range the city occupies, the sequence is not the canopy sequence either"
+      },
+      {
+        "rqs": ["RQ2"],
+        "if": "the canopy term itself differs between spatially disjoint folds",
+        "then": "either the relationship genuinely varies across the city or something omitted and spatially smooth is moving it, and this design cannot tell those two apart; the study says so rather than mapping the variation, which is the whole reason the locally weighted coefficient surface was set aside"
+      },
+      {
+        "rqs": ["RQ3"],
+        "if": "canopy and impervious cover separate cleanly at 120 m in every city",
+        "then": "the free national layers are adequate at block scale for this purpose, which is the most transferable thing this study could report, since it tells every mid-sized office that the products it can already download are fine enough to work with"
+      },
+      {
+        "rqs": ["RQ3"],
+        "if": "separability holds in some cities and fails in others",
+        "then": "adequacy is a property of a city's built fabric rather than of the data, and the study reports which kinds of city it failed in and on which measure, so an office can run the same check on its own city before committing a season to the analysis"
+      },
+      {
+        "rqs": ["RQ3"],
+        "if": "separability fails everywhere",
+        "then": "the brief's leading risk is realised, no ordering is published from these products in any city, and the study's contribution is to have measured an obstacle the literature discusses without quantifying; the next design would need city-specific canopy mapping, which is exactly the capability the constraints rule out, and that is the finding worth putting in front of a funder"
+      },
+      {
+        "rqs": ["RQ4"],
+        "if": "cross-applied fits lose less accuracy than the receiving city's own fold-to-fold spread",
+        "then": "a canopy response estimated in one of these cities can be borrowed by another, which would be the single most useful outcome for an office that cannot run this analysis itself; the claim still stays bounded to the cities studied and to the mid-morning summer hour, and is offered as an invitation to test it elsewhere rather than as a national constant"
+      },
+      {
+        "rqs": ["RQ4"],
+        "if": "cross-application costs more accuracy than the receiving city's own spread in every pair",
+        "then": "published canopy thresholds, including those in the opened literature, should not be carried into a new city, and the study says plainly that each city needs its own fit; that is a negative answer with a direct practical use, since borrowing is what an office does by default when it reads a number in a paper"
+      },
+      {
+        "rqs": ["RQ4"],
+        "if": "transfer holds between some pairs of cities and not others",
+        "then": "the study reports which pairs and what those cities share on the contrast axes they were chosen for, and offers that as a hypothesis for a later and larger design rather than as a rule, because three to five cities cannot establish what governs transferability"
+      },
+      {
+        "rqs": ["RQ5"],
+        "if": "most of the blocks an ordering prioritises sit in the canopy range where the Worcester comparison placed the weakest satellite-to-air agreement",
+        "then": "the ordering is at its weakest precisely where it would be used, and the study publishes it with that stated beside it rather than buried, so an office weighing it against what it knows about afternoon conditions on those streets can see why its own judgement should carry weight"
+      },
+      {
+        "rqs": ["RQ5"],
+        "if": "the prioritised blocks sit mostly in the better-agreeing canopy range",
+        "then": "the proxy is on firmer published ground for this particular use, though the quantity is still a surface temperature and still a mid-morning one, and the claim is not widened on that basis; the labelling stays on the output either way"
+      },
+      {
+        "rqs": ["RQ5"],
+        "if": "no ordering is produced in any city",
+        "then": "the question becomes whether the city-wide statement should be offered to a planting office at all, and the answer is yes, with the same narrowing of hour and quantity and with the separability measures published so that the next team knows what it is up against"
+      }
+    ],
+    "limitations": [
+      "The quantity measured is land-surface temperature at a fixed mid-morning overpass, so the claim is narrowed accordingly in the title, the question and every output: this is not a claim about afternoon air temperature, about thermal comfort, or about who suffers in a heat wave, and nothing in the design offers a route to extend it to those. The constraint is not a caveat on an otherwise general result; it is the boundary of what the study is about.",
+      "The cities are chosen for contrast rather than drawn from a frame, so nothing here estimates a quantity for mid-sized US cities as a class. The operational band of 100,000 to 500,000 residents in a principal city of its metropolitan area is a reasoned choice argued from the capability the design assumes, not a standard, and a different band would admit different cities and could give a different answer about transfer.",
+      "Canopy cover, impervious cover and surface temperature all derive from the same family of satellite observations, so errors in the explanatory layers may not be independent of the temperature being explained; the stability screen across adjacent years of the annual series bounds this but does not remove it.",
+      "Landsat 8 and Landsat 9 both carry their thermal bands at a native 100 m and the delivered product is resampled to 30 m, so even the 120 m analysis cell is not wholly independent of its neighbours as a thermal measurement. The instrument compresses the contrast between adjacent blocks before any model sees it, which means a failure to discriminate between blocks cannot be attributed cleanly to the city rather than to the sensor. Recomputing the spread at 240 m bounds this but does not resolve it, and because coarsening moves the analysis scale and the footprint sharing together, that recomputation cannot say which of the two a change belongs to.",
+      "Whether a city receives an ordering is settled by the measured spread of predicted cooling and the agreement between folds, not by which model form was adopted — but the forms do not all reach that measurement equally. The interaction form is the only one under which the predicted cooling varies for a reason beyond the block's own canopy cover; an additive smooth varies it by however much the fitted curve bends across the range the city occupies, and no more; the additive linear form assigns one number to every block and so can never clear any positive floor. A city whose canopy response is close to straight therefore receives no ordering from this design even where canopy and temperature are plainly related there, and that outcome is a statement about how little its blocks differ in implied cooling rather than about whether canopy cools.",
+      "The 16-day repeat cycle and summer cloud bound how many scenes a cell's summer mean rests on, and that number varies across a city in ways that may themselves relate to land cover.",
+      "The only opened evidence on how satellite surface temperature tracks near-surface air temperature in a mid-sized city comes from one city and thirteen sensors, which is thin ground for the label attached to the ordering, and the label should be read as the best available published landmark rather than as a calibration.",
+      "This is an observational association, not the effect of planting: no tree is planted and no block is watched before and after, so a predicted difference is what the fitted relationship implies for a block that has more canopy, not what planting would deliver on a block that does not.",
+      "Nothing in the design distinguishes shade from transpiration, or separates canopy from the water, soil, building height and street width that travel with it, so a block's position in an ordering reflects whatever else comes with having trees there."
+    ],
+    "implications": [
+      "If separability holds and the predicted cooling both discriminates between blocks and holds steady across the city, a mid-sized city office can order its planting candidates from free national products with one or two staff over a season, and the published assembly steps and decision rules make the analysis repeatable without the team that wrote them.",
+      "If separability fails, the useful output is the measurement of the obstacle itself: it tells offices not to buy a 30 m ordering, and it tells funders what city-specific canopy mapping would actually buy them, which is a sharper case than the general argument for better data.",
+      "Whatever the outcome, the hour and the quantity travel with every number, so a reader cannot mistake an ordering of mid-morning surface temperature for an ordering of human exposure; this is the design's main obligation to the audience and it is built into the outputs rather than left to the reader.",
+      "The cross-application table answers the question an office actually asks when it meets a canopy threshold in a paper: can I use this number here. A negative answer is as actionable as a positive one, because borrowing is the default behaviour it would correct.",
+      "Everything is published — the city list, the assembly steps, the separability measures, the fits, the stability tests and the cities where no ordering could be offered — because an office choosing a method needs the failures at least as much as the successes, and because a method that only ever appears where it worked cannot be judged."
+    ]
+  },
+  "references": [
+    {
+      "id": "S1",
+      "citation": "Jung, M. C., Dyson, K., and Alberti, M. (2021). Urban landscape heterogeneity influences the relationship between tree canopy and land surface temperature. Urban Forestry & Urban Greening, 57, 126930.",
+      "doi": "10.1016/j.ufug.2020.126930"
+    },
+    {
+      "id": "S2",
+      "citation": "Elmes, A., Healy, M., Geron, N., Andrews, M. M., Rogan, J., Martin, D. G., Sangermano, F., Williams, C. A., and Weil, B. (2020). Mapping spatiotemporal variability of the urban heat island across an urban gradient in Worcester, Massachusetts using in-situ Thermochrons and Landsat-8 Thermal Infrared Sensor (TIRS) data. GIScience & Remote Sensing, 57(7), 845-864.",
+      "doi": "10.1080/15481603.2020.1818950"
+    },
+    {
+      "id": "S3",
+      "citation": "Ralls, C., Polyakov, A. Y., and Shandas, V. (2024). Scale-dependent effects of urban canopy cover, canopy volume, and impervious surfaces on near-surface air temperature in a mid-sized city. Land, 13(11), 1741.",
+      "doi": "10.3390/land13111741"
+    },
+    {
+      "id": "S4",
+      "citation": "US Geological Survey. Landsat Collection 2 Surface Temperature.",
+      "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature"
+    },
+    {
+      "id": "S5",
+      "citation": "US Geological Survey. Landsat 8.",
+      "url": "https://www.usgs.gov/landsat-missions/landsat-8"
+    },
+    {
+      "id": "S6",
+      "citation": "Multi-Resolution Land Characteristics Consortium. National Land Cover Database data.",
+      "url": "https://www.mrlc.gov/data"
+    },
+    {
+      "id": "S7",
+      "citation": "US Geological Survey. USGS EROS Archive - Land Cover - Annual NLCD Collection 1.2 Fractional Impervious Surface.",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-land-cover-annual-nlcd-collection-12-fractional-impervious"
+    },
+    {
+      "id": "S8",
+      "citation": "National Aeronautics and Space Administration. Landsat 9 mission.",
+      "url": "https://science.nasa.gov/mission/landsat-9"
+    }
+  ]
+}

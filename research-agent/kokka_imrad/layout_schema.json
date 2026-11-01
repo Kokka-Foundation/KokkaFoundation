@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kokkafoundation.org/schemas/imrad-layout.json",
+  "title": "IMRaD research layout",
+  "description": "A planned research project laid out as Introduction, Methods, Results and Discussion. It is a plan: the Results section describes what will be produced, never findings.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "topic", "goal", "research_questions", "introduction", "methods", "results_plan", "discussion", "references"],
+  "properties": {
+    "title": {"type": "string", "minLength": 5},
+    "topic": {"type": "string", "minLength": 3},
+    "goal": {"type": "string", "minLength": 10},
+    "research_questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "question"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^RQ[0-9]+$"},
+          "question": {"type": "string", "minLength": 10},
+          "hypothesis": {"type": ["string", "null"]},
+          "kind": {"enum": ["descriptive", "comparative", "explanatory", "exploratory", "evaluative", "predictive"]}
+        }
+      }
+    },
+    "introduction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["background", "gap", "significance"],
+      "properties": {
+        "background": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/claim"}
+        },
+        "gap": {"$ref": "#/$defs/claim"},
+        "significance": {"type": "string", "minLength": 10}
+      }
+    },
+    "methods": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["design", "routes", "ethics", "threats_to_validity"],
+      "properties": {
+        "design": {"type": "string", "minLength": 10},
+        "routes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "rqs", "approach", "data_sources", "sampling", "analysis", "rationale", "alternatives", "status"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^M[0-9]+$"},
+              "rqs": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^RQ[0-9]+$"}},
+              "approach": {"type": "string", "minLength": 5},
+              "data_sources": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["name", "access", "public"],
+                  "properties": {
+                    "name": {"type": "string", "minLength": 2},
+                    "access": {"type": "string", "minLength": 3},
+                    "public": {"type": "boolean"},
+                    "url": {"type": "string"}
+                  }
+                }
+              },
+              "sampling": {"type": "string", "minLength": 3},
+              "analysis": {"type": "string", "minLength": 5},
+              "rationale": {"type": "string", "minLength": 5},
+              "alternatives": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 3}},
+              "status": {"enum": ["proposed", "accepted", "rejected"]},
+              "rejection_reason": {"type": "string"}
+            }
+          }
+        },
+        "ethics": {"type": "string", "minLength": 10},
+        "threats_to_validity": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["threat", "mitigation", "routes"],
+            "properties": {
+              "threat": {"type": "string", "minLength": 5},
+              "mitigation": {"type": "string", "minLength": 5},
+              "routes": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^M[0-9]+$"}}
+            }
+          }
+        }
+      }
+    },
+    "results_plan": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "rqs", "routes", "output", "description", "decision_rule"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^R[0-9]+$"},
+          "rqs": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^RQ[0-9]+$"}},
+          "routes": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^M[0-9]+$"}},
+          "output": {"enum": ["table", "figure", "map", "model", "dataset", "narrative", "other"]},
+          "description": {"type": "string", "minLength": 10},
+          "decision_rule": {"type": "string", "minLength": 10}
+        }
+      }
+    },
+    "discussion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["interpretations", "limitations", "implications"],
+      "properties": {
+        "interpretations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["rqs", "if", "then"],
+            "properties": {
+              "rqs": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^RQ[0-9]+$"}},
+              "if": {"type": "string", "minLength": 5},
+              "then": {"type": "string", "minLength": 5}
+            }
+          }
+        },
+        "limitations": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 5}},
+        "implications": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 5}}
+      }
+    },
+    "references": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "citation"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^S[0-9]+$"},
+          "citation": {"type": "string", "minLength": 10},
+          "url": {"type": "string"},
+          "doi": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statement", "sources"],
+      "properties": {
+        "statement": {"type": "string", "minLength": 10},
+        "sources": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^S[0-9]+$"}}
+      }
+    }
+  }
+}

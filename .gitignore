@@ -1,3 +1,10 @@
 .DS_Store
 ._*
 ~$*
+
+# Research agent
+.venv/
+__pycache__/
+.pytest_cache/
+research-agent/projects/*/.argus/
+research-agent/projects/*/.claude/settings.local.json
