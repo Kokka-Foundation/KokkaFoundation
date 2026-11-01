@@ -2,9 +2,5 @@
 ._*
 ~$*
 
-# Research agent
-.venv/
-__pycache__/
-.pytest_cache/
-research-agent/projects/*/.argus/
-research-agent/projects/*/.claude/settings.local.json
+# Research agent: its own repo, Kokka-Foundation/research-agent
+/research-agent/
