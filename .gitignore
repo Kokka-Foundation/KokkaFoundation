@@ -1,3 +1,6 @@
 .DS_Store
 ._*
 ~$*
+
+# Research agent: its own repo, Kokka-Foundation/research-agent
+/research-agent/
