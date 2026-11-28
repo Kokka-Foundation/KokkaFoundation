@@ -14,9 +14,12 @@ Kokka Foundation's governance documents. Each document is kept in three forms:
 |---|---|---|
 | `Governing Documents/` | Bylaws, Conflict of Interest Policy, Partnership Framework | Conflict of Interest Policy adopted November 27, 2026. Bylaws and Partnership Framework: drafts for review by Pennsylvania nonprofit counsel; adopted by Board vote |
 | `Board Service Agreements/` | A blank agreement, plus copies for each director | Ready to sign |
-| `Independence Questionnaires/` | A blank questionnaire, plus copies for each director | Ready to sign; completed every year |
+| `Independence Questionnaires/` | The blank questionnaire only | Completed every year. Per-director and completed copies are confidential and kept in `legal/private/`, which git ignores |
 
 After editing a file in `source/`, run `tools/build_legal.sh` to regenerate `word/` and
 `pdf/`. The Bylaws Word document is edited directly; the script only converts it to PDF.
 
-Signed copies are corporate records. Keep them somewhere private, not in this repository.
+Signed Board Service Agreements and the adopted Conflict of Interest Policy are in
+`Signed 2026-11-27/`. Completed Independence Questionnaires are confidential: the form promises
+directors their answers are shared only with the Board and its advisers. Keep them in
+`legal/private/`, never in git.

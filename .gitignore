@@ -4,3 +4,11 @@
 
 # Research agent: its own repo, Kokka-Foundation/research-agent
 /research-agent/
+
+# Independence Questionnaires are confidential (the form promises answers are shared only with
+# the Board and its advisers). Only the blank form is tracked; the rest live in legal/private/.
+legal/private/
+legal/word/Independence Questionnaires/*
+!legal/word/Independence Questionnaires/Independence Questionnaire - Blank.docx
+legal/pdf/Independence Questionnaires/*
+!legal/pdf/Independence Questionnaires/Independence Questionnaire - Blank.pdf

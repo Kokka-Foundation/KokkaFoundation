@@ -13,7 +13,7 @@ seeking exemption under IRC §501(c)(3).
 | Folder | What's in it |
 |---|---|
 | [`brand/`](brand/README.md) | The brand kit: the smiling-K logos in every colourway, favicons, social images, colours, fonts and Word templates. |
-| [`legal/`](legal/README.md) | Governance documents, each as a Markdown source (`source/`), Word document (`word/`) and PDF (`pdf/`): the bylaws, the Conflict of Interest Policy, the Kokka & Company partnership framework, the Board Service Agreement and the Director Independence Questionnaire, with per-director copies of the last two. |
+| [`legal/`](legal/README.md) | Governance documents, each as a Markdown source (`source/`), Word document (`word/`) and PDF (`pdf/`): the bylaws, the Conflict of Interest Policy, the Kokka & Company partnership framework, the Board Service Agreement (blank and per-director) and the blank Director Independence Questionnaire. Completed questionnaires are confidential and are not in this repository. |
 | [`tools/`](tools/) | `build_legal.sh` regenerates `legal/word/` and `legal/pdf/` from the Markdown sources in `legal/source/`. |
 | [`website/`](website/README.md) | The kokkafoundation.org website: same design system as kokkaco.com, in forest green. |
 | [`strat/`](strat/) | Strategy drafts: the Pittsburgh program strategy and a directory of local officials and partner organizations. |
