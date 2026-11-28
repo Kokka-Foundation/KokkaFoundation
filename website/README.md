@@ -39,7 +39,7 @@ Checked against the "vibe-coded" diagnosis in `kokkaco-sites/virgil/README.md`.
 | `src/data/content.ts` | **All the copy**, each block tagged with its source (bylaws, strategy, framework, MAPS). Anything tagged `[DRAFT]` was written for the site and needs approving or replacing. |
 | `src/pages/` | Home, Mission, Focus areas (what we plan to take on first; none running yet), one page per focus area (`/focus-areas/:slug`), About, Get Involved. |
 | `src/assets/`, `public/` | Logos and favicons copied from `../brand/`. Recopy rather than edit. |
-| `public/staticwebapp.config.json` | Azure Static Web Apps (the same host as kokkaco.com): 404 page and redirects from the old `/work` and `/research` URLs. After the first deploy, check that `/mission` (no trailing slash) serves `mission/index.html`. |
+| `wrangler.jsonc`, `worker.js`, `public/_redirects`, `public/_headers` | Cloudflare (Workers static assets) on kokkafoundation.org and www: 404 page, redirects from the old `/work`, `/research`, `/focus-areas` and `/ideas` URLs, and security headers. `worker.js` runs only for `/media/*`, adding the byte-range support Safari on iPhone and iPad needs to play the home page video. Deploy with `npm run deploy`. |
 
 Rules carried over from the brand kit: the logo's baby blue is never used for text, and the
 site never uses a `@kokkaco.com` address.

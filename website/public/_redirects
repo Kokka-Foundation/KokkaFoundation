@@ -1,0 +1,13 @@
+# Old URLs (the section is Projects again, 22 November 2026). Specific rules first.
+/focus-areas/research      /projects/kokka-lab     301
+/focus-areas/pathways      /projects/education     301
+/focus-areas/public-money  /projects/public-data   301
+/ideas/research            /projects/kokka-lab     301
+/ideas/pathways            /projects/education     301
+/ideas/public-money        /projects/public-data   301
+/focus-areas/:slug         /projects/:slug         301
+/ideas/:slug               /projects/:slug         301
+/focus-areas               /projects               301
+/ideas                     /projects               301
+/work                      /projects               301
+/research                  /projects/kokka-lab     301
