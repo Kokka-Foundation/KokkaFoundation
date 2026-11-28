@@ -15,6 +15,8 @@ seeking exemption under IRC §501(c)(3).
 | [`brand/`](brand/README.md) | The brand kit: the smiling-K logos in every colourway, favicons, social images, colours, fonts and Word templates. |
 | [`legal/`](legal/README.md) | Governance documents, each as a Markdown source (`source/`), Word document (`word/`) and PDF (`pdf/`): the bylaws, the Conflict of Interest Policy, the Kokka & Company partnership framework, the Board Service Agreement and the Director Independence Questionnaire, with per-director copies of the last two. |
 | [`tools/`](tools/) | `build_legal.sh` regenerates `legal/word/` and `legal/pdf/` from the Markdown sources in `legal/source/`. |
+| [`website/`](website/README.md) | The kokkafoundation.org website: same design system as kokkaco.com, in forest green. |
+| [`strat/`](strat/) | Strategy drafts: the Pittsburgh program strategy and a directory of local officials and partner organizations. |
 
 The Foundation's research agent, which turns a topic and context into a reviewed IMRaD
 research layout, lives in its own repository:
@@ -28,9 +30,11 @@ research layout, lives in its own repository:
   modernize outdated systems and processes, and account for where their money and staff time
   go. Slogan: *"If you are feeling lost, we have the MAPS."*
 
-**The bylaws, Conflict of Interest Policy and partnership framework are drafts for review by
-Pennsylvania nonprofit counsel and a CPA.** None has been adopted by the Board. The Board Service Agreement and
-the Independence Questionnaire are ready for directors to sign.
+**The bylaws and partnership framework are drafts for review by Pennsylvania nonprofit counsel
+and a CPA,** and have not been adopted by the Board. The Conflict of Interest Policy was adopted
+on November 27, 2026. Board Service Agreements with Ishaan Ravichander, Joseph Kalarickal and
+Avhan Misra were countersigned on November 27, 2026, and Avhan Misra and Joseph Kalarickal have
+completed their Independence Questionnaires.
 
 The brand kit is copied from the Kokka design suite (`@kokka-company/design`, The Kokka
 Foundation sub-brand). Don't edit the copies here by hand: regenerate them there and copy
