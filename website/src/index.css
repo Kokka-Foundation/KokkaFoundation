@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Tones ───────────────────────────────────────────────────────────────────────
+   dark  = evergreen #1B3320, the Foundation's main colour (nav, headers, footer and
+           every other section). Mint is the accent; mint is never used on paper.
+   paper = warm off-white #F4F2EC, never pure white. Forest green #2B6035 is the
+           accent and heading colour; leaf is too light for small text on it.
+   deep  = forest night #0A1A10, the footer only. */
+.tone-dark, .tone-deep {
+  --ink-heading: 255 255 255;
+  --ink-body: 205 210 206;
+  --ink-accent: 134 219 157;
+  --ink-muted: 152 163 154;
+  --ink-on-accent: 27 51 32;
+  --line: 255 255 255;
+  --surface: 17 38 26;
+  background-color: #1B3320;
+  color: rgb(var(--ink-body));
+}
+.tone-deep { background-color: #0A1A10; }
+.tone-paper {
+  --ink-heading: 43 96 53;
+  --ink-body: 55 65 81;
+  --ink-accent: 43 96 53;
+  --ink-muted: 88 98 92;
+  --ink-on-accent: 255 255 255;
+  --line: 27 51 32;
+  --surface: 236 233 224;
+  background-color: #F4F2EC;
+  color: rgb(var(--ink-body));
+}
+
+@layer base {
+  body { @apply antialiased; background-color: #1B3320; }
+  :focus-visible { outline: 2px solid rgb(var(--ink-accent)); outline-offset: 2px; }
+  ::selection { background: #86DB9D; color: #1B3320; }
+}
+
+/* ── Motion: one easing, two durations (200ms interactions, 600ms entrances). ──── */
+:root { --ease: cubic-bezier(0.22, 1, 0.36, 1); --enter: 600ms; }
+
+/* Blocks fade up once as they scroll into view. Only when JavaScript is running
+   (index.html adds .js), so the prerendered HTML is fully visible without it. */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity var(--enter) var(--ease), transform var(--enter) var(--ease); }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
+/* Logo: the smiling K fades in and "Kokka Foundation" slides out from behind it;
+   hovering tucks the wordmark back. Same motion as kokkaco.com, without the glow.
+   Ratios from lockup-horizontal (viewBox 3176 x 701): the K ends at 0.976h, the
+   wordmark starts after 1.03h. */
+.logo-fx { --logo-h: 2.75rem; --logo-split: calc(var(--logo-h) * 1.03); --logo-w: calc(var(--logo-h) * 3176 / 701);
+  position: relative; display: block; width: var(--logo-w); height: var(--logo-h); }
+.logo-fx-sm { --logo-h: 2.25rem; }
+.logo-fx img { position: absolute; top: 0; height: var(--logo-h); width: var(--logo-w); max-width: none; }
+.logo-fx-k { position: absolute; left: 0; top: 0; width: var(--logo-split); height: var(--logo-h); overflow: hidden;
+  animation: logo-fade var(--enter) var(--ease) backwards; }
+.logo-fx-k img { left: 0; }
+.logo-fx-window { position: absolute; left: var(--logo-split); top: 0; width: calc(var(--logo-w) - var(--logo-split)); height: var(--logo-h); overflow: hidden; }
+.logo-fx-word { position: absolute; inset: 0; transform: translate3d(0, 0, 0); opacity: 1;
+  transition: transform var(--enter) var(--ease), opacity var(--enter) var(--ease);
+  animation: logo-slide-out var(--enter) var(--ease) 300ms backwards; }
+.logo-fx-word img { left: calc(var(--logo-split) * -1); }
+.logo-fx:hover .logo-fx-word, .logo-fx:focus-visible .logo-fx-word { transform: translate3d(-100%, 0, 0); opacity: 0; }
+.logo-fx-waiting .logo-fx-k, .logo-fx-waiting .logo-fx-word { animation-play-state: paused; }
+@keyframes logo-fade { from { opacity: 0; } }
+@keyframes logo-slide-out { from { transform: translate3d(-100%, 0, 0); opacity: 0; } }
+
+/* Nav links: accent underline grows on hover; bold width is reserved so nothing shifts. */
+.nav-item { position: relative; }
+.nav-item::before { content: ''; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; background: rgb(var(--ink-accent));
+  opacity: 0; transition: opacity 200ms var(--ease); }
+.nav-item:hover::before, .nav-item:focus-visible::before, .nav-item[aria-current="page"]::before { opacity: 1; }
+.nav-label { display: inline-flex; flex-direction: column; }
+.nav-label::after { content: attr(data-label); font-weight: 700; height: 0; overflow: hidden; visibility: hidden; pointer-events: none; }
+.nav-item:hover .nav-label, .nav-item:focus-visible .nav-label, .nav-item[aria-current="page"] .nav-label { font-weight: 700; color: rgb(var(--ink-heading)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .logo-fx-k, .logo-fx-word, .nav-item::before { animation: none; transition: none; }
+}
+
+/* Ganges River Group design credit, ported from kokkaco-sites DesignCredit.astro.
+   Three unbreakable units: "Website Designed by", "[logo], a DBA of", "Kokka & Company". */
+.grg-credit { margin: 0; max-width: none; }
+.grg-credit__unit { white-space: nowrap; }
+.grg-credit__by { display: inline-block; max-width: 100%; }
+/* The lettering's baseline is 20.3% up the logo, 4px at 200px wide. */
+.grg-credit__logo { display: inline-block; vertical-align: -4px; color: inherit; text-decoration: none; transition: opacity 0.2s ease; }
+.grg-credit__logo > span {
+  display: block; width: 200px; aspect-ratio: 3187.57 / 313.8; background-color: currentColor;
+  -webkit-mask: var(--grg-logo) center / contain no-repeat; mask: var(--grg-logo) center / contain no-repeat;
+}
+.grg-credit__logo:hover, .grg-credit__logo:focus-visible { opacity: 0.75; }
+.grg-credit__logo:focus-visible { outline: 1px solid currentColor; outline-offset: 3px; }
+@media (max-width: 40rem) {
+  .grg-credit { container-type: inline-size; flex: 1 1 100%; }
+  .grg-credit > span { font-size: clamp(9px, (100cqi - 206px) / var(--grg-credit-measure), 1em); }
+}
+@media (forced-colors: active) {
+  .grg-credit__logo > span { background-color: LinkText; forced-color-adjust: none; }
+}
