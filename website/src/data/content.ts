@@ -67,7 +67,7 @@ export const halves: { letter: Letter; title: string; body: string }[] = [
   {
     letter: 'M',
     title: 'Modernization',
-    body: 'Building civic technology and digital services for the public agencies and community groups that serve under resourced neighborhoods, and training local students to build it with us.',
+    body: 'Civic technology and digital services for the public agencies and community groups that serve under resourced neighborhoods, and paths into technology careers for the people who live there.',
   },
   {
     letter: 'A',
@@ -131,7 +131,6 @@ export const programs: Program[] = [
     work: [
       'Hands on learning in technology, science and the skilled trades.',
       'Partnerships with employers, unions and schools, so learning leads to real jobs.',
-      'Paid, real work on the Foundation’s own projects where possible.',
       'Support for families and adult learners, not just students.',
     ],
   },
