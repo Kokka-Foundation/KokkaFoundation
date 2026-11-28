@@ -2,3 +2,5 @@ node_modules
 dist
 dist-ssr
 .env
+.wrangler
+.dev.vars
